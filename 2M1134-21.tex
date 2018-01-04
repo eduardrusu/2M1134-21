@@ -36,7 +36,6 @@
 \usepackage[T1]{fontenc}
 \usepackage{ae,aecompl}
 
-
 %%%%% AUTHORS - PLACE YOUR OWN PACKAGES HERE %%%%%
 
 % Only include extra packages if you really need them. Common packages are:
@@ -52,23 +51,21 @@
 % overwriting existing commands. Example:
 %\newcommand{\pcm}{\,cm$^{-2}$}	% per cm-squared
 
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-
 %%%%%%%%%%%%%%%%%%% TITLE PAGE %%%%%%%%%%%%%%%%%%%
 
 % Title of the paper, and the short title which is used in the headers.
 % Keep the title short and informative.
-\title[TBD]{(TBD) Spectroscopy of the quadruply imaged quasar 2M1134$-$2103}
+\title[TBD]{(TBD) Independent Discovery and Spectroscopy of the Quadruply Imaged Quasar 2M1134$-$2103}
 
 % The list of authors, and the short list which is used in the headers.
 % If you need two or more lines of authors, add an extra line using \newauthor
 \author[TBD et al.]
 {[Order TBD]
+Cristian E. Rusu,$^{1}$\thanks{Subaru Fellow; e-mail: cerusu@naoj.org}
 Ciprian T. Berghea,$^{2}$ 
 Christopher D. Fassnacht,$^{3}$   
-Anupreeta More,$^{4}$
  \newauthor
-Cristian E. Rusu,$^{1}$\thanks{Subaru Fellow; e-mail: cerusu@naoj.org}
+Anupreeta More,$^{4}$
 and Paul L. Schechter (?),$^{5}$\\
 % List of institutions
 $^1$Subaru Telescope, National Astronomical Observatory of Japan, 650 N Aohoku Pl, Hilo, HI 96720\\ 
@@ -82,7 +79,7 @@ $^{5}$ MIT Kavli Institute, Cambridge, MA, USA\\
 \date{Accepted XXX. Received YYY; in original form ZZZ}
 
 % Enter the current year, for the copyright statements etc.
-\pubyear{2017}
+\pubyear{2018}
 
 % Don't change these lines
 \begin{document}
@@ -92,7 +89,7 @@ $^{5}$ MIT Kavli Institute, Cambridge, MA, USA\\
 
 % Abstract of the paper
 \begin{abstract}
-Present Ciprian's strategy leading to the independent discovery. Maybe also mention that Ciprian independently discovered another quad, include PS 0214+4618 which turned out to be a pair of stars, and present Ciprian's list of candidate doubles. The spectroscopy analysis. Independent modeling of the system.
+\textbf{[Present Ciprian's strategy leading to the independent discovery. Maybe also mention that Ciprian independently discovered another quad, include PS 0214+4618 which turned out to be a pair of stars, and present Ciprian's list of candidate doubles in the appendix. The spectroscopy analysis, source redshift 2.74. Independent modeling of the system.]}
 \end{abstract}
 
 % Select between one and six entries from the list of approved keywords.
@@ -101,64 +98,152 @@ Present Ciprian's strategy leading to the independent discovery. Maybe also ment
 keyword1 -- keyword2 -- keyword3
 \end{keywords}
 
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-
 %%%%%%%%%%%%%%%%% BODY OF PAPER %%%%%%%%%%%%%%%%%%
 
 \section{Introduction}
 
-Paul's paper \citet[][Paper 1]{lucey17}.
+To date, 43\footnote{\url{http://masterlens.astro.utah.edu/}; also private communications}  quadruple gravitationally lensed quasars (quads) have been discovered across various imaging surveys, using multiple techniques. These include \textbf{[... say while Oguri uses spectroscopy... Importance and rarity of quads, specifically bright large sep ones]}
 
-\section{Methods, Observations, Simulations etc.}
+Encouraged by the serendipitous discovery of the bright quad Andromeda's Parachute by \textbf{BERGHEA}, we have begun a systematic search for lensed quasars inside the footprint of the Panoramic Survey Telescope and Rapid Response System \citep[Pan-STARRS1, hereafter PS1;][]{chambers16}. Indeed, as the first PS1 data was released in December 2016, mining it for lensed quasars has only recently begun \textbf{[Ostrovski et al. (2018)]}, making it likely that other lensed quasars, including bright, large separation quads, are yet to be found. Indeed, given the PS1 sky coverage and depth, \textbf{[Oguri Marshall]} estimate that it contains $\sim2000$ lensed quasars, including 300 quads. 
 
-Section~\ref{sec:spec}.
+Recently, \citet[][hereafter Paper 1]{lucey17} have announced the discovery of a new bright, large-separation quad, 2M1134$-$2103. This was a serendipitous discovery, as part of a search for extended 2MASS \textbf{[Skrutskie et al. 1997]} sources inside the PS1 footprint, to include as targets for the Taipan Galaxy Survey \textbf{[da Cunha et al. 2017]}.  As part of our search, we have independently discovered this system based only on PS1 data. Here, we aim to present a more in-depth modeling of the archival imaging data, looking in particular to identify the cause for the unusually large shear inferred in Paper 1. In addition, we present for the first time spectroscopic data for this system. 
 
-\subsection{Spectroscopy}
-\label{sec:spec} % used for referring to this section from elsewhere
+The structure of this paper is as follows: in Section~\ref{sec:search} we describe our lensed quasar search technique and its current status. In Section~\ref{sec:imag} we describe our analysis of the archival imaging data of 2M1134$-$2103, and in Section~\ref{sec:spec} our newly acquired spectroscopic data. In Section~\ref{sec:lens} we present our mass modeling of  2M1134$-$2103, and provide plausible explanations for the unusually large shear. We conclude in Section~\ref{sec:conc}. Throughout, all quoted confidence levels are 68\%.
 
-Fig.~\ref{fig:example_figure}
+\section{A search for gravitationally lensed quasar candidates in Pan-STARRS1}
+\label{sec:search} 
 
-% Example figure
+\textbf{[Start with a brief PS1 description.]}
+
+\section{Reduction and analysis of the 2M1134$-$2103 imaging data}
+\label{sec:imag} 
+
+Paper 1 reports relative astrometry of the four quasar images of 2M1134$-$2103, measured from VST-ATLAS \textbf{[Shanks et al. 2015]} data. As the VST-ATLAS is not publicly accessible, we instead make use of the PS1 archival data. While the VST-ATLAS data has better seeing ($0.72\arcsec$), the PS1 data is deeper. The processing of the archival data \citep{flewelling16} is described in \citep{magnier16a}, and includes removal of the instrumental signature, as well as photometric and astrometric calibration \citep{magnier16b}.
+
+Paper 1 has shown that the lensing galaxy in 2M1134$-$2103 can be convincingly identified by processing imaging data from the VISTA Hemisphere Survey \citep[hereafter VHS;][]{mcmahon13}. Here, we independently model the archival VHS images in the $Y$, $J$ and $Ks$ filters.
+
+\section{Spectroscopy with the Keck Telescope}
+\label{sec:spec} 
+
+\textbf{Look for signs of microlensing by comparing the flux ratios in the continuum and in the emission lines}.
+\textbf{Lens redshift?}.
+
+\section{Gravitational lens mass modeling and the source of shear} 
+\label{sec:lens} 
+
+\textbf{Rewrite if appropriate if Chris gets the lens redshift}. Section~\ref{sec:spec}
+
+\begin{table*}
+%\rotatebox{90}{
+ \centering
+ \begin{minipage}{155mm}
+  \caption{Relative astrometry and absolute photometry of 2M1134$-$2103}
+  \begin{tabular}{@{}llllllll@{}}
+  \hline 
+Filter (lim. mag) & A & B & C & D & G & GX & Seeing [$\arcsec$] \\ 
+ \hline
+all (x-axis) & $0.000\pm0.000$ & $-0.733\pm0.005$ & $1.944\pm0.006$ & $1.262\pm0.014$ & $0.74\pm0.04$ & $-2.50\pm0.05$ &  \\
+all (y-axis) & $0.000\pm0.000$ & $1.757\pm0.006$ & $-0.776\pm0.006$ & $1.350\pm0.020$ & $0.75\pm0.10$ & $-3.32\pm0.05$ &  \\
+ \hline
+$g$ (24.2) & $17.08\pm0.005$ & $17.37\pm0.005$ & $17.26\pm0.005$ & $18.90\pm0.014$ & $-$ & $-$ & $\sim1.7$ \\
+$r$ (24.5) & $16.85\pm0.005$ & $17.06\pm0.005$ & $17.00\pm0.005$ & $18.67\pm0.005$ & $-$ & [$23.37\pm0.10$] & $\sim1.2$ \\
+$i$ (24.5) & $16.81\pm0.005$ & $16.88\pm0.005$ & $16.83\pm0.005$ & $18.46\pm0.005$ & $-$ & [$21.75\pm0.08$] & $\sim1.2$ \\
+$z$ (23.6) & $16.87\pm0.005$ & $16.90\pm0.005$ & $16.87\pm0.005$ & $18.49\pm0.006$ & $-$ & $-$ & $\sim1.1$ \\
+$y$ (22.6) & $16.79\pm0.04$ & $16.72\pm0.03$ & $16.70\pm0.03$ & $18.29\pm0.04$ & $-$ & $-$ & $\sim1.0$ \\
+$Y$ (22.2) & $16.08\pm0.008$ & $15.98\pm0.007$ & $16.02\pm0.007$ & $17.57\pm0.016$ & $-$ & $-$ & $\sim0.85$ \\
+$J$ (21.4) & $15.92\pm0.005$ & $15.81\pm0.005$ & $15.83\pm0.005$ & $17.35\pm0.012$ & [$19.05\pm0.12$] & $-$ & $\sim0.85$ \\
+$Ks$ (20.1) & $15.34\pm0.006$ & $15.13\pm0.006$ & $15.19\pm0.009$ & $16.81\pm0.027$ & [$17.33\pm0.09$] & $-$ & $\sim0.85$ \\
+\hline
+\end{tabular}
+\\ 
+{\footnotesize We use the quasar image naming convention from Paper 1. Relative astrometry, in arcseconds, is positive from East to West (x-axis) and from South to North (y-axis). Magnitudes are in the AB ($grizy$) and Vega ($YJKs$) systems, and are corrected for Galactic extinction following \citet{schlafly11}. The $1\sigma$ limiting magnitudes are computed in $2\arcsec$-radius blank sky apertures around the system. The errors on magnitudes are those from MCMC, with the minimum uncertainty boosted to 0.005 mag, and do not include zeropoint or PSF uncertainties. The magnitudes of G and GX should be considered unreliable, as in order for the fit to converge, the effective radius was fixed to $<1$ pixel.}
+%\bigskip
+\label{tab:data}
+\end{minipage}
+\end{table*}
+
+\subsection{Estimates of the lens redshift}
+\label{sec:redshift} 
+
+Method Nelder-Mead \citep{nelder65} for minimization, implemented in \texttt{Scipy} \citep{oliphant07}
+
+Markov Chain Monte Carlo (MCMC) \texttt{emcee} \citep{foreman13}
+ 
+ \texttt{extinction}\footnote{\url{http://extinction.readthedocs.io/en/latest/}} implementation of the \citet{cardelli89} extinction function
+
 \begin{figure}
-	% To include a figure from a file named example.*
-	% Allowable file formats are eps or ps if compiling using latex
-	% or pdf, png, jpg if compiling using pdflatex
-	\includegraphics[width=\columnwidth]{figures/itest.eps}
-    \caption{Test}
-    \label{fig:example_figure}
+	\includegraphics[width=\columnwidth]{figures/color.eps}
+    \caption{Color composite ($riz$) of the Pan-STARRS1 data, shown in logarithmic scale to enhance faint objects. North is up and East is to the left, and the image size is $60\arcsec\times60\arcsec$. 2M1134$-$2103 is located at the center.}
+    \label{fig:color}
 \end{figure}
 
+\begin{figure}
+	\includegraphics[width=\columnwidth]{figures/fluxratioinversecomplete.eps}
+    \caption{Measured and inferred flux ratios of the four quasar images. Solid lines connect observed flux ratios in all available filters, and dashed lines of corresponding colors mark the flux ratios predicted by the SIS$+\gamma$ lens mass model.}
+    \label{fig:fluxratio}
+\end{figure}
+
+\begin{figure*}
+	\includegraphics[width=\textwidth]{figures/hostlens.eps}
+    \caption{Residuals after morphological modeling of imaging data with \texttt{hostlens}. The size of the cutouts is $15\arcsec\times15\arcsec$. The images were divided by the associated noise maps, then smoothed with a 3-pixel Gaussian, to enhance structure. The positions of the components that were modeled in each band are marked with star symbols.} 
+    \label{fig:hostlens}
+\end{figure*}
+
+Fig.~\ref{fig:hostlens}
+
+Fig.~\ref{fig:fluxratio}
+
+Fig.~\ref{fig:color}
+
 \section{Conclusions}
+\label{sec:conc} 
+
+Useful for cosmography due to easily measurable time delays, however difficult environment.
 
 \section*{Acknowledgements}
 
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+The authors wish to thank Chih-Fan Chen for granting access to his iterative PSF reconstruction code.
+This research made use of \texttt{Astropy}, a community-developed core Python package for Astronomy \citep{astropy13}. Plots were produced with \texttt{Matplotlib} \citep{hunter07}.
+
+The Pan-STARRS1 Surveys (PS1) and the PS1 public science archive have been made possible through contributions by the Institute for Astronomy, the University of Hawaii, the Pan-STARRS Project Office, the Max-Planck Society and its participating institutes, the Max Planck Institute for Astronomy, Heidelberg and the Max Planck Institute for Extraterrestrial Physics, Garching, The Johns Hopkins University, Durham University, the University of Edinburgh, the Queen's University Belfast, the Harvard-Smithsonian Center for Astrophysics, the Las Cumbres Observatory Global Telescope Network Incorporated, the National Central University of Taiwan, the Space Telescope Science Institute, the National Aeronautics and Space Administration under Grant No. NNX08AR22G issued through the Planetary Science Division of the NASA Science Mission Directorate, the National Science Foundation Grant No. AST-1238877, the University of Maryland, Eotvos Lorand University (ELTE), the Los Alamos National Laboratory, and the Gordon and Betty Moore Foundation.
+
+Based on observations obtained as part of the VISTA Hemisphere Survey, ESO Progam, 179.A-2010 (PI: McMahon). Based on data obtained from the ESO Science Archive Facility under request number
+cerusu312487. 
+
+Some of the data presented herein were obtained at the W. M. Keck Observatory, which is operated as a scientific partnership among the California Institute of Technology, the University of California and the National Aeronautics and Space Administration. The Observatory was made possible by the generous financial support of the W. M. Keck Foundation.
+
+The authors recognize and acknowledge the very significant cultural role and reverence that the summit of Mauna Kea has always had within the indigenous Hawaiian community. We are most fortunate to have the opportunity to conduct observations from this superb mountain.
 
 %%%%%%%%%%%%%%%%%%%% REFERENCES %%%%%%%%%%%%%%%%%%
-
 % The best way to enter references is to use BibTeX:
-
 %\bibliographystyle{mnras}
 %\bibliography{example} % if your bibtex file is called example.bib
-
-
 % Alternatively you could enter them by hand, like this:
 % This method is tedious and prone to error if you have lots of references
 \begin{thebibliography}{99}
+\bibitem[\protect\citeauthoryear{Astropy Collaboration et al.}{2013}]{astropy13} Astropy Collaboration, et al., 2013, A\&A, 558, A33 
+\bibitem[\protect\citeauthoryear{Cardelli, Clayton, \& Mathis}{1989}]{cardelli89} Cardelli J.~A., Clayton G.~C., Mathis J.~S., 1989, ApJ, 345, 245 
+\bibitem[\protect\citeauthoryear{Chambers et al.}{2016}]{chambers16} Chambers K.~C., et al., 2016, arXiv, arXiv:1612.05560 
+ \bibitem[\protect\citeauthoryear{Flewelling et al.}{2016}]{flewelling16} Flewelling H.~A., et al., 2016, arXiv, arXiv:1612.05243
+\bibitem[\protect\citeauthoryear{Foreman-Mackey et al.}{2013}]{foreman13} Foreman-Mackey D., Hogg D.~W., Lang D., Goodman J., 2013, PASP, 125, 306 
+\bibitem[\protect\citeauthoryear{Hunter}{2007}]{hunter07} Hunter, J.~D., et al. 2007, Computing in Science \& Engineering, 9, 3, 90-95
 \bibitem[\protect\citeauthoryear{Lucey et al.}{2017}]{lucey17}
 Lucey J.~R., Schechter P.~L., Smith R.~J., Anguita T., 2017, arXiv, arXiv:1711.02674
+\bibitem[\protect\citeauthoryear{Magnier et al.}{2016a}]{magnier16a} Magnier E.~A., et al., 2016a, arXiv, arXiv:1612.05240 
+\bibitem[\protect\citeauthoryear{Magnier et al.}{2016b}]{magnier16b} Magnier E.~A., et al., 2016b, arXiv, arXiv:1612.05242 
+\bibitem[\protect\citeauthoryear{McMahon et al.}{2013}]{mcmahon13} McMahon R.~G., Banerji M., Gonzalez E., Koposov S.~E., Bejar V.~J., Lodieu N., Rebolo R., VHS Collaboration, 2013, Msngr, 154, 35
+\bibitem[\protect\citeauthoryear{Nelder \& Mead}{1965}]{nelder65} Nelder, J.~A., Mead. R., 1965, The Computer Journal 7, 308-13
+\bibitem[\protect\citeauthoryear{Oliphant}{2007}]{oliphant07} Oliphant, T.~E., 2007, Computing in Science \& Engineering, 9, 10-20
+\bibitem[\protect\citeauthoryear{Schlafly \& Finkbeiner}{2011}]{schlafly11} Schlafly E.~F., Finkbeiner D.~P., 2011, ApJ, 737, 103 
 \end{thebibliography}
-
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 %%%%%%%%%%%%%%%%% APPENDICES %%%%%%%%%%%%%%%%%%%%%
 
 \appendix
 
-\section{Some extra material}
+\section{List of candidates?}
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-
 
 % Don't change these lines
 \bsp	% typesetting comment
