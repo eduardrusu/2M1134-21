@@ -63,13 +63,13 @@
 
 % Title of the paper, and the short title which is used in the headers.
 % Keep the title short and informative.
-\title[ Spectroscopy and shear in 2M1134$-$2103]{[TBD] A Search for Gravitationally Lensed Quasars in PanSTARRS1: Spectroscopy and Sources of Shear in 2M1134$-$2103}
+\title[ Spectroscopy and shear in 2M1134$-$2103]{A Search for Gravitationally Lensed Quasars in PanSTARRS1: Spectroscopy and Sources of Shear in the Diamond 2M1134$-$2103}
 
 % The list of authors, and the short list which is used in the headers.
 % If you need two or more lines of authors, add an extra line using \newauthor
 \author[Rusu et al.]
-{\textbf{[TBD]}
-Cristian E. Rusu,$^{1}$\thanks{Subaru Fellow; e-mail: cerusu@naoj.org}
+{
+Cristian E. Rusu,$^{1}$\thanks{Subaru Fellow; e-mail: \texttt{cerusu@naoj.org}}
 Ciprian T. Berghea,$^{2}$ 
 Christopher D. Fassnacht,$^{3}$   
  \newauthor
@@ -95,33 +95,33 @@ $^{4}$ IPMU\\
 
 % Abstract of the paper
 \begin{abstract}
-\textbf{[Present Ciprian's strategy leading to the independent discovery. Maybe also mention that Ciprian independently discovered another quad, include PS 0214+4618 which turned out to be a pair of stars, and present Ciprian's list of candidate doubles in the appendix. The spectroscopy analysis, source redshift 2.74. Independent modeling of the system.]}
+We present results of a search for gravitationally lensed quasar candidates in PanSTARRS1. We independently discovered three quadruply imaged systems, including 2M1134$-$2103, for which we obtain spectroscopy for the first time. The source quasar redshift is 2.74, \textbf{[more about spectroscopy]}. We perform a detailed mass modeling of this system using available archival imaging data, and find evidence that the unusually large shear responsible for the diamond-like shape can mainly be attributed to a faint companion $\sim4\arcsec$ away, and to a galaxy group $\sim30\arcsec$ away. We also set limits on the redshift of lensing galaxy, based on its brightness, the image separation, and an analysis of the observed flux ratios.
 \end{abstract}
 
 % Select between one and six entries from the list of approved keywords.
 % Don't make up new ones.
 \begin{keywords}
-keyword1 -- keyword2 -- keyword3
+gravitational lensing: strong -- quasars -- quasars: individual: 2M1134$-$2103
 \end{keywords}
 
 %%%%%%%%%%%%%%%%% BODY OF PAPER %%%%%%%%%%%%%%%%%%
 
-\section{Introduction}
+\section{Introduction} 
 
-To date, 43\footnote{\url{http://masterlens.astro.utah.edu/}; also private communications}  quadruple gravitationally lensed quasars (quads) have been discovered across various imaging surveys, using multiple techniques. These include \textbf{[... say while Oguri uses spectroscopy... Look into Lucey, Adri, Fernanda papers... Importance and rarity of quads, specifically bright large sep ones]}
+To date, 43\footnote{\url{http://masterlens.astro.utah.edu/}; also private communications} quadruple  (quad) and $\sim150$ double gravitationally lensed quasars are known. Their value as probes of cosmology and astrophysics has been explored observationally for the past four decades \citep[e.g., see reviews by][]{claeskens02,treu16}, yet their number is still a limiting factor for many focused studies \citep[e.g.,][]{oguri12,schechter14,bonvin17}. We are currently in a post-Sloan Digital Sky Survey \citep{york00} epoch when the large ongoing imaging surveys such as the Panoramic Survey Telescope and Rapid Response System \citep[Pan-STARRS1, hereafter PS1;][]{chambers16}, the Dark Energy Survey \citep{flaugher15} and the Hyper Suprime-Cam Subaru Strategic Program \citep{aihara17} do not (yet) have a spectroscopic counterpart. As a result, contemporary dedicated searches for lensed quasars need to rely on selecting their candidates by applying machine learning techniques such as artificial neural networks \citep{agnello15} or gaussian mixture models \citep{williams17} to multi-filter photometry catalogues in conjunction with pixel-by-pixel pattern recognition; by looking for flux and position offsets between these surveys and \textit{Gaia} \citep{lindegren16,lemon17,agnello17}; and/or by complementing these with variability information \citep{berghea17}. 
 
-Encouraged by the serendipitous discovery by \citet{berghea17} of the first quad from the Panoramic Survey Telescope and Rapid Response System \citep[Pan-STARRS1, hereafter PS1;][]{chambers16}, we have begun a systematic search for lensed quasars inside this survey. Indeed, as the first PS1 data was released in December 2016, mining it for lensed quasars has only recently begun \citep[e.g.,][]{ostrovski18}, making it likely that other lensed quasars, including bright, large separation quads, are yet to be found. Indeed, given the PS1 sky coverage and depth, \citet{oguri10b} estimate that it contains $\sim2000$ lensed quasars, including 300 quads. 
+Encouraged by the serendipitous discovery by \citet{berghea17} of the first quad from PS1, we have begun a systematic search for lensed quasars inside this survey. Indeed, as the first PS1 data was released in December 2016, mining it for lensed quasars has only recently begun \citep[e.g.,][]{ostrovski18}, making it likely that other lensed quasars, including bright, large separation quads, are yet to be found. Indeed, given the PS1 sky coverage and depth, \citet{oguri10b} estimate that it contains $\sim2000$ lensed quasars, including 300 quads. 
 
 Recently, \citet[][hereafter Paper~1]{lucey17} have announced the discovery of a new bright, large-separation quad, 2M1134$-$2103. This was a serendipitous discovery, as part of a search for extended 2MASS \citep{skrutskie97} sources inside the PS1 footprint, to include as targets for the Taipan Galaxy Survey \citep{dacunha17}.  As part of our search, we have independently discovered this system based only on PS1 data. Here, we aim to present a more in-depth modeling of the archival imaging data, looking in particular to identify the cause for the unusually large shear inferred in Paper~1. In addition, we present for the first time spectroscopic data for this system. 
 
-The structure of this paper is as follows: in Section~\ref{sec:search} we describe our lensed quasar search technique and its current status. In Section~\ref{sec:imag} we describe our analysis of the archival imaging data of 2M1134$-$2103, and in Section~\ref{sec:spec} our newly acquired spectroscopic data. In Section~\ref{sec:lens} we present our mass modeling of  2M1134$-$2103, and provide plausible explanations for the unusually large shear. We conclude in Section~\ref{sec:conc}. Throughout, all quoted confidence levels are 68\%. 
+The structure of this paper is as follows: in Section~\ref{sec:search} we describe our lensed quasar search technique and its current status. In Section~\ref{sec:imag} we describe our analysis of the archival imaging data of 2M1134$-$2103, and in Section~\ref{sec:spec} our newly acquired spectroscopic data. In Section~\ref{sec:lens} we present our mass modeling of 2M1134$-$2103, and provide plausible explanations for the unusually large shear. We conclude in Section~\ref{sec:conc}. Throughout, all quoted confidence levels are 68\%. 
 
 \section{A search for gravitationally lensed quasar candidates in Pan-STARRS1}
 \label{sec:search} 
 
-\textbf{[Start with a brief PS1 description.]}
+\textbf{[Start with a brief PS1 description. Present Ciprian's strategy leading to the independent discovery. Mention that Ciprian independently discovered another two quads, and include PS 0214+4618 which turned out to be a pair of stars. Present Ciprian's list of candidate doubles in the appendix?]}
 
-\textbf{[In the following sections, we focus on modeling imaging and spectroscopic data of 2M1134$-$2103.]}
+In the following sections, we focus on modeling imaging and spectroscopic data of 2M1134$-$2103.
 
 \section{Reduction and morphological modeling of the 2M1134$-$2103 imaging data}
 \label{sec:imag} 
@@ -130,9 +130,9 @@ Paper~1 reports relative astrometry of the four quasar images of 2M1134$-$2103, 
 
 We obtained from the PS1 and VHS archives $180\arcsec\times180\arcsec$ cutouts around 2M1134$-$2103 in all available filters, large enough to contain stars to model the point-spread function (PSF) and to determine the image orientation. We subtracted the sky background from the VHS images using \texttt{SExtractor} \citep{bertin96}, and resampled all images with \texttt{Swarp} \citep{bertin02} to a common orientation. We measured final pixel scales with \texttt{Scamp} \citep{bertin06}.
 
-We find that modeling the quasar images by using nearby stars as PSFs results in significant residuals, which could affect the image flux measurements and the characterization of the lensing galaxy. We therefore use \texttt{hostlens} \citep{rusu16}, which can model an arbitrary number of point-like and extended sources using a common PSF, fitted to the data as a sum of two concentric Moffat \citep{moffat69} profiles. This improves the fitting in all bands. To remove residuals still remaining at the centers of the three bright quasar images in the $rizYJKs$ bands, we use the PSF reconstruction technique described in \citet{chen16}, with the best-fit analytical PSF as a starting point. This technique reconstructs the PSF iteratively, on a grid of pixels, under the assumption that it does not vary across the quasar images. The remaining residuals at the location of the quasar images are negligible, as can be seen in Fig. ~\ref{fig:hostlens}.
+We find that modeling the quasar images using nearby stars as PSFs results in significant residuals, which could affect the image flux measurements and the characterization of the lensing galaxy. We therefore use \texttt{hostlens} \citep{rusu16}, which can model an arbitrary number of point-like and extended sources using a common PSF, fitted to the data as a sum of two concentric Moffat \citep{moffat69} profiles. This improves the fitting in all bands. To remove residuals still remaining at the centers of the three bright quasar images in the $rizYJKs$ bands, we use the PSF reconstruction technique described in \citet{chen16}, with the best-fit analytical PSF as a starting point. This technique reconstructs the PSF iteratively, on a grid of pixels, under the assumption that it does not vary across the quasar images. The remaining residuals at the location of the quasar images are negligible, as can be seen in Fig.~\ref{fig:hostlens}.
 
-In the PS1 data we do not detect any sign of the lensing galaxy, which however stands out in the VHS $J$ and $Ks$ images. We model its light profile in these bands at the same time with the quasar images, using a de Vaucouleurs \citep{devaucouleurs48} profile common for early-type lensing galaxies. We are not able to convincingly fit a light profile with ellipticity, but a circular model is enough to remove all the residuals at the location of the lensing galaxy. Using a Markov Chanin Monte Carlo (MCMC) approach, we find that the lensing galaxy flux is highly degenerate with the effective radius of the de Vaucouleurs, and cannot be reliably constrained. 
+In the PS1 data we do not detect any sign of the lensing galaxy, which however stands out in the VHS $J$ and $Ks$ images. We model its light profile in these bands at the same time with the quasar images, using a de Vaucouleurs \citep{devaucouleurs48} profile common for early-type lensing galaxies. We are not able to convincingly fit a light profile with ellipticity, but a circular model is enough to remove all the residuals at the location of the lensing galaxy. Using a Markov Chain Monte Carlo (MCMC) approach, we find that the lensing galaxy flux is highly degenerate with the effective radius of the de Vaucouleurs profile, and is therefore unreliable. 
 
 In order to perform a gravitational lens modeling of 2M1134$-$2103 we need to estimate reliable relative astrometry for the quasar images and the lensing galaxy. For the three brightest quasar images we take the mean and scatter between the measured relative astrometry in different filters (excluding $g$, where the seeing is significantly larger), whereas for the lensing galaxy and the faint image we only use the $J$ and $Ks$ filters. Indeed, the separation between the brightest and faintest images decreases as a function of wavelength in the PS1 images, as the contribution from the lensing galaxy, though unresolved, increases. We report out measured astrometry and photometry in Table \ref{tab:data}. Our astrometry is consistent with the one presented in Paper~1 within $1-2\sigma$.
 
@@ -141,25 +141,6 @@ In order to perform a gravitational lens modeling of 2M1134$-$2103 we need to es
     \caption{Residuals after morphological modeling of imaging data with \texttt{hostlens}. The size of the cutouts is $15\arcsec\times15\arcsec$. The images were divided by the associated noise maps, then smoothed with a 3-pixel Gaussian, to enhance structure. The positions of the components that were modeled in each band are marked with star symbols. GX (see Section \ref{sec:lens}), conspicuous in the $r$ and $i$ bands, is left unmodeled.} 
     \label{fig:hostlens}
 \end{figure*}
-
-\section{Spectroscopy with the Keck Telescope}
-\label{sec:spec} 
-
-\textbf{Source redshift 2.74, not far from the Paper~1 estimate of $\sim3.5$ based on PS1 colors. Lens redshift?}
-
-\section{Gravitational lens mass modeling and the source of shear} 
-\label{sec:lens} 
-
-\textbf{Update if Chris gets the lens redshift}. 
-
-We perform gravitational lens mass modeling of 2M1134$-$2103 with \texttt{glafic} \citep{oguri10a}, using the observed relative positions of the quasar images and the lensing galaxy as constraints. We do not impose constraints based on the flux ratios, as these might be affected by microlensing, extinction, and intrinsic variability \citep[e.g.,][]{yonehara08}. However, we analyze the observed flux ratios under the assumptions that they are affected by extinction, in Section \ref{sec:redshift}. We use the source quasar redshift measured from spectroscopy, $z_s=2.74$, and the lens redshift limits we infer below in Section \ref{sec:redshift}, $z_l\sim0.45-1.2$.
-
-We start with the same mass model used in Paper 1, a singular isothermal sphere with external shear (SIS$+\gamma$). The $1.23\arcsec$ Einstein radius corresponds to a lens velocity dispersion of 245 km/s (330 km/s) for $z_l\sim0.45$ ($z_l\sim1.2$). This model has $\chi^2/dof$\footnote{degrees of freedom}$=7.5/3$, most of which is due to the difference between the measured and predicted position of image D relative to the lens G (following the nomenclature in Paper 1). We recover the result of Paper 1, that an unusually large shear of $\sim0.35$ at 44 deg W of N is required to fit this system. 
-
-Secondly, we fit a model which allows for mass ellipticity, SIE$+\gamma$. Indeed, quads have enough constraints to disentangle internal and external sources of shear, and our fit shows a dramatic improvement to $\chi^2/dof=0.1/1$. This model requires a shear of $\sim0.40$, slightly larger than before, and a mass axis ratio of 0.66, with the long axis at 40 deg E of N, almost perpendicular to that of the shear. While our imaging data does not have sufficient resolution to fit an elliptical light profile, studies of quads show that the mass and light profiles are typically aligned in lensing galaxies \citep[e.g.,][]{keeton98,sluse12}.
-
-As both the SIS$+\gamma$ and SIE$+\gamma$ models are consistent in their requirement of large external shear, we look for potential sources of shear from the environment of 2M1134$-$2103. In Fig.~\ref{fig:color} we display a $60\arcsec\times60\arcsec$ color composite image around the quad, which clearly shows a group of red galaxies, the brightest of which is a $i=19.32$ galaxy located at $\alpha=11:34:39.0$, $\delta=-21:03:00.8$, $30\arcsec$ from the quad, in the direction of 45 deg W of N.  The PS1 and VHS colors of this galaxy imply a photometric redshift of $0.70\pm0.09$, estimated with \texttt{BPZ} \citep{benitez00}. The existence of the galaxy group at this location imply that it is responsible for part of the measured shear.  
-
 
 \begin{table*}
 %\rotatebox{90}{
@@ -190,30 +171,44 @@ $Ks$ (20.1) & $15.34\pm0.006$ & $15.13\pm0.006$ & $15.19\pm0.009$ & $16.81\pm0.0
 \end{minipage}
 \end{table*}
 
-\subsection{Flux ratio analysis and the lens redshift}
-\label{sec:redshift} 
+\section{Spectroscopy with the Keck Telescope}
+\label{sec:spec} 
 
-\textbf{Look for signs of microlensing by comparing the flux ratios in the continuum and in the emission lines.}
+\textbf{[Available data, reduction and analysis. Source redshift 2.74, not far from the Paper~1 estimate of $\sim3.5$ based on PS1 colors. Lens redshift? Other features?]}
 
-Method Nelder-Mead \citep{nelder65} for minimization, implemented in \texttt{Scipy} \citep{oliphant07}
+\section{Gravitational lens mass modeling and the source of shear} 
+\label{sec:lens} 
 
-bright elliptical $0.70\pm0.09$
+We perform gravitational lens mass modeling of 2M1134$-$2103 with \texttt{glafic} \citep{oguri10a}, using the observed relative positions of the quasar images and the lensing galaxy as constraints. We do not impose constraints based on the flux ratios, as these might be affected by microlensing, extinction, and intrinsic variability \citep[e.g.,][]{yonehara08}. However, we analyze the observed flux ratios under the assumptions that they are affected by extinction, in Section \ref{sec:redshift}. 
 
-\citet{falco99,jean98}
+We start with the same mass model used in Paper 1, a singular isothermal sphere with external shear (SIS$+\gamma$). This model has $\chi^2/dof$\footnote{degrees of freedom}$=7.5/3$, most of which is due to the difference between the measured and predicted position of image D relative to the lens G (following the nomenclature in Paper 1). We recover the results of Paper 1, in particular that an unusually large shear of $\sim0.34$ at 44 deg W of N is required to fit this system. 
 
-(MCMC) \texttt{emcee} \citep{foreman13}
- 
- \texttt{extinction}\footnote{\url{http://extinction.readthedocs.io/en/latest/}} implementation of the \citet{cardelli89} extinction function
- 
- \citep{sheth03} galaxy velocity dispersion function
- 
- \citet{auger09}\footnote{ Code available at \url{https://github.com/tcollett/LensPop/tree/master/stellarpop/}}
+Secondly, we fit a model which allows for mass ellipticity, SIE$+\gamma$. Indeed, quads have enough constraints to disentangle internal and external sources of shear, and our fit shows a dramatic improvement to $\chi^2/dof=0.1/1$. This model requires a shear of $\sim0.39$, slightly larger than before, and a mass axis ratio of $0.80^{+0.10}_{-0.18}$, with the long axis at $37^{+5}_{-13}$ deg E of N, almost perpendicular to that of the shear. While our imaging data does not have sufficient resolution to fit an elliptical light profile, studies of quads show that the mass and light profiles of lensing galaxies are typically aligned \citep[e.g.,][]{keeton98,sluse12}.
+
+As both the SIS$+\gamma$ and SIE$+\gamma$ models are consistent in their requirement of large external shear, we look for potential sources of shear from the surrounding environment. In Fig.~\ref{fig:color} we display a $60\arcsec\times60\arcsec$ color composite image around 2M1134$-$2103, which clearly shows a small group of red galaxies, the brightest of which is a $i=19.32$ galaxy located at $\alpha=11:34:39.0$, $\delta=-21:03:00.8$, $30\arcsec$ from the quad, in the direction of 45 deg W of N.  The PS1 and VHS colors of this galaxy imply a photometric redshift of $0.70\pm0.09$, estimated with \texttt{BPZ} \citep{benitez00}. The existence of the galaxy group at this location implies that it is responsible for part of the measured shear. However this is unlikely to be the complete picture, as an SIS profile at the location of this galaxy would require a velocity dispersion of at least $\sim1100$ km/s to produce the measured shear, depending on the redshift of the quad. 
+
+Fig. ~\ref{fig:hostlens} reveals another clue, closer to 2M1134$-$2103. After subtracting the quasar images, an additional component is detected in filters $r$ and $i$, $4.16\arcsec$ from image A, also in the direction of the shear, towards SE. It is unclear whether this new component, which we name GX, is a galaxy or a star, as it is too faint ($i\sim21.75$) to constrain its morphology. Under the assumption that it is a galaxy, its colors suggest a redshift lower than the one of the lensing galaxy, which is only detected in the near-infrared VHS filters. We incorporate GX into a third lensing model, in order to estimate its effect on the external shear. As we do not know the redshifts for either G or GX, we consider the simplest case in which G and GX are modeled as SIS of equal strength, at the same redshift. This model is expected to be an upper limit to the contribution of GX to the lensing configuration, as GX is likely a lower redshift, faint galaxy. We obtain a good fit with $\chi^2/dof=2.2/3$, and a residual external shear of $\sim0.20$, oriented as before. In this model, the two lenses are located $\sim4.5$ Einstein radii apart. Our model shows that GX can explain a significant fraction of the shear we measured in our initial SIS$+\gamma$ model. We expect that in reality most of the measured shear is an interplay between the effects of GX and the nearby group. In our third model, if the galaxy group was located at the common redshift of G and GX, it would require a velocity dispersion of $\sim830$ km/s to account for the remaining shear. 
+
+\textbf{[Update if Chris gets the lens redshift]}. In the analysis above we did not assume particular values of source and lens redshifts, except when we estimated the velocity dispersion of the galaxy group at $z\sim0.7$. The flux ratios are also insensitive to the choice of redshifts, however the estimated time delays depend on them. To estimate the time delays, we use the source quasar redshift $z_s=2.74$ measured from spectroscopy, and the lens redshift limits we infer below in Section \ref{sec:redshift}, $z_l\sim0.45-1.5$. For $z_l\sim0.45$ and the SIS$+\gamma$ model, the estimated time delays are $\Delta \mathrm{CB}\sim7$ days, $\Delta \mathrm{CA}\sim30$ days and $\Delta \mathrm{CD}\sim55$ days. The order of the image time arrival is the same in all three models, with image C leading. For the SIE$+\gamma$ model $\Delta \mathrm{CA}$ and $\Delta \mathrm{CD}$ are $\sim$ 20\% shorter, whereas for the G$+$GX$+\gamma$ model $\Delta \mathrm{CA}$ is $\sim15\%$ longer and $\Delta \mathrm{CD}\sim25\%$ shorter. For $z_l\sim1.5$, all time delays are $\sim6.5$ times longer. 
 
 \begin{figure}
 	\includegraphics[width=\columnwidth]{figures/color.eps}
-    \caption{Color composite ($riz$) of the Pan-STARRS1 data, shown in custom range logarithmic scale to enhance faint objects. North is up and East is to the left, and the image size is $60\arcsec\times60\arcsec$. 2M1134$-$2103 is located at the center.}
+    \caption{Color composite ($riz$) of the Pan-STARRS1 data, shown in custom range logarithmic scale to enhance faint objects. N is up and E is to the left, and the image size is $60\arcsec\times60\arcsec$. 2M1134$-$2103 is located at the center.}
     \label{fig:color}
 \end{figure}
+
+\subsection{Flux ratio analysis and the lens redshift}
+\label{sec:redshift} 
+
+\textbf{[Update if Chris gets the lens redshift.]} We show the measured image flux ratios in Fig.~\ref{fig:fluxratio}, based on Table \ref{tab:data}. Most of the six ratios show a clear dependence on wavelength. Interpreted as due to extinction, these ratios imply that A is the least reddened image, in agreement with image D being closest to the lensing galaxy, and the major axis of the lensing galaxy being oriented towards B and C, according to the SIE$+\gamma$ model. We also show in Fig.~\ref{fig:fluxratio} the predicted flux ratios given by the SIS$+\gamma$ model. All predicted ratios are above the measured ones, again consistent with extinction. The predicted SIS$+\gamma$ fluxes are very similar, within $\sim10\%$, but the G$+$GX$+\gamma$ model predicts a demagnified image A, about as bright as D. All models predict image B to be the brightest, as observed in the VHS data. The predicted B/C is invariant across all three models, as the shear is almost perpendicular to the direction of these two images. In fact, this ratio is the only one which matches the observations, in the reddest filter.
+
+Flux ratios of quasar images have been used in the past to study the extinction properties of lensing galaxies \citep[e.g.,][]{falco99} as well as to infer lens redshifts \citep[e.g.,][]{jean98}. Here, we use them to infer the lens redshift $z_l$ as well as the de-reddened flux ratios (relative magnifications) $M_i$, where $i$ refers to each of the six image pairs, independent of the chosen mass model. Following \citet[e.g.,][]{falco99}, we optimize these parameters as well as the differential extinctions $E_i$ and the shape of the extinction curve $R$ by minimizing
+
+\begin{equation}
+\chi^2=\sum_{j=1}^{N_\lambda}\sum_{i=1}^{N_\mathrm{imag}}{\frac{\left[m^r_i(\lambda_j)-m^b_i(\lambda_j) - 2.5\log M_i - E_iR\left(\frac{\lambda_j}{1+z_l}\right)      \right]^2}{\sigma^{b,2}_{ij}+\sigma^{r,2}_{ij}}}
+\end{equation}
+
+\noindent where $j$ is the filter index, superscripts $b$ and $r$ refer to the blue an red image in each pair, respectively, and $\sigma_{ij}$ is the magnitude measurement uncertainty. We use the central wavelength of each filter, and the \citet{cardelli89} extinction function implemented in \texttt{extinction}\footnote{\url{http://extinction.readthedocs.io/en/latest/}}. We perform the minimization using the Nelder-Mead \citep{nelder65} method implemented in \texttt{Scipy} \citep{oliphant07}, starting from random positions of the parameter space and further exploring around the solution with \texttt{emcee} \citep{foreman13}, to insure that we have found the global solution. 
 
 \begin{figure}
 	\includegraphics[width=\columnwidth]{figures/fluxratioinversecomplete.eps}
@@ -221,16 +216,16 @@ bright elliptical $0.70\pm0.09$
     \label{fig:fluxratio}
 \end{figure}
 
-Fig.~\ref{fig:hostlens}
+We find the best-fit solution ($\chi^2/dof=213.4/37$) with $z_l=0.45^{+0.03}_{-0.03}$, $R=2.5^{+0.12}_{-0.12}$ slightly smaller than the Galactic extinction curve curve with R$_V=3.1$, small E$_i\lesssim0.1$ consistent with the results in \citet{falco99}, and flux ratios B/A $=1.28$, C/A $=1.20$, D/A $=0.30$. These parameter values are robust if we remove from the fit all image pairs containing D (new fit $\chi^2/dof=145.8/17$), in case our decomposition of G and D is problematic due to the low image resolution. They are also robust to the choise of the extinction function. Except for B/C, which matches the prediction of the mass models, the flux ratios are smaller than predicted. The quality of the fits is statistically rather poor, although such large $\chi^2$ values are found by \citet[e.g.,][]{falco99} in other lensing systems as well. In our analysis, we have ignored any contribution from microlensing and quasar intrinsic variability, which can also affect flux ratios chromatically \citep[e.g.,][]{yonehara08}, and also from lensing by substructure, which is wavelength-independent. Thee effects are unconstrained by our currently available data. \textbf{[Look for signs of microlensing by comparing the flux ratios in the continuum and in the emission lines.]}
 
-Fig.~\ref{fig:fluxratio}
-
-Fig.~\ref{fig:color}
-
+While the lens redshift inferred above is precise, intrinsic variability, microlensing and substructure effects may make it inaccurate. We note that due to the low image resolution, proximity to image D, and morphological compactness which may affect the extracted photometry, we could not obtain a robust photometric redshift for this galaxy. Looser but more robust redshift constraints can be set by using the observed image separation and the estimated magnitude of the lens in the filter in which it is brightest. On the one hand, the image separation gives the lens velocity dispersion as a function of redshift; on the other, assuming an early-type spectral template, the measured magnitude can be converted into a rest-frame absolute magnitude as a function of redshift\footnote{We use the \texttt{mag2mag} routine from \citet{auger09}, available at \url{https://github.com/tcollett/LensPop/tree/master/stellarpop/}}, and then into a velocity dispersion \citep{faber76}. We find a lower limit of $z_l\sim0.5$, below which the two velocity dispersion estimates disagree, and an upper limit of $z_l\sim1.5$, above which the lens velocity dispersion is $\sim400$ km/s, a value above which the galaxy velocity dispersion function is vanishingly small \citep{sheth03}. The lower limit is close to the value inferred from our flux ratio analysis, and the upper one is above the Paper 1 estimate of $z_l\sim1$.
+ 
 \section{Conclusions and Future Works}
 \label{sec:conc} 
 
-\textbf{Useful for cosmography due to easily measurable time delays (bright, large separation), however complex environment. RXJ0911$+$0551 has a comparably elongated lensing, is a member of a cluster of galaxies that provides the necessary tide. Say that detecting the host allows better modeling and reference Suyu. What data is necessaty, such as environment spectroscopy. Higher resolution images will measure lens ellipticity}
+We have started a search for gravitationally lensed quasars in PS1. \textbf{[Add more detail.]} We have  independently discovered three large separation quads, including 2M1134$-$2103. We present for the first time spectroscopy of this system, confirming it as a lensed quasar with source redshift 2.74. \textbf{[Add more spectroscopy detail.]} The image flux ratios show a monotonic dependence on wavelength, which we use to estimate the lens redshift, under the assumption that the dependence is caused by extinction. 
+
+Our mass modeling confirms that 2M1134$-$2103 is affected by large shear, for which we identify two potential sources: a group of galaxies at $z\sim0.7$, $30\arcsec$ from the lens, and another faint companion $\sim4\arcsec$ away. Future multi-object spectroscopy is require to determine whether these are part of a larger cluster, or physically associated with the lens. The large image separation, brightness and estimated time delays ranging from several days to several months, depending on the lens redshift, make this a valuable system to use for cosmography \citep[e.g.,][]{bonvin17}, provided that the environment can be characterized with future, deep imaging and spectroscopy \citep[e.g.,][]{sluse17,rusu17,wilson16}. High resolution Hubble Space Telescope or adaptive optics imaging is necessary to constrain the morphology of the lensing galaxy, and to further constrain the mass models using the expected extended Einstein ring \citep[e.g.,][]{chen16,wong17}. 
 
 \section*{Acknowledgements}
 
@@ -254,27 +249,33 @@ The authors recognize and acknowledge the very significant cultural role and rev
 % This method is tedious and prone to error if you have lots of references
 \begin{thebibliography}{99}
 \bibitem[\protect\citeauthoryear{Astropy Collaboration et al.}{2013}]{astropy13} Astropy Collaboration, et al., 2013, A\&A, 558, A33 
+\bibitem[\protect\citeauthoryear{Agnello et al.}{2015}]{agnello15} Agnello A., Kelly B.~C., Treu T., Marshall P.~J., 2015, MNRAS, 448, 1446 
+\bibitem[\protect\citeauthoryear{Agnello et al.}{2017}]{agnello17} Agnello A., et al., 2017, arXiv, arXiv:1711.03971 
+\bibitem[Aihara et al.(2017)]{aihara17} Aihara, H., Armstrong, R., Bickerton, S., et al.\ 2017, arXiv:1702.08449 
 \bibitem[\protect\citeauthoryear{Auger et al.}{2009}]{auger09} Auger M.~W., Treu T., Bolton A.~S., Gavazzi R., Koopmans L.~V.~E., Marshall P.~J., Bundy K., Moustakas L.~A., 2009, ApJ, 705, 1099 
 \bibitem[\protect\citeauthoryear{Ben{\'{\i}}tez}{2000}]{benitez00} Ben{\'{\i}}tez N., 2000, ApJ, 536, 571
 \bibitem[\protect\citeauthoryear{Berghea et al.}{2017}]{berghea17} Berghea C.~T., Nelson G.~J., Rusu C.~E., Keeton C.~R., Dudik R.~P., 2017, ApJ, 844, 90
 \bibitem[\protect\citeauthoryear{Bertin 
 \& Arnouts}{1996}]{bertin96} Bertin E., Arnouts S., 1996, A\&AS, 117, 393 
-\bibitem[\protect\citeauthoryear{Bertin et al.}{2002}]{bertin02} 
-\bibitem[\protect\citeauthoryear{Bertin}{2006}]{bertin06} Bertin 
-E., 2006, ASPC, 351, 112 
-Bertin E., Mellier Y., Radovich M., Missonnier G., Didelon P., Morin B., 
-2002, ASPC, 281, 228 
+\bibitem[\protect\citeauthoryear{Bertin et al.}{2002}]{bertin02} Bertin E., Mellier Y., Radovich M., Missonnier G., Didelon P., Morin B., 2002, ASPC, 281, 228 
+\bibitem[\protect\citeauthoryear{Bertin}{2006}]{bertin06} Bertin E., 2006, ASPC, 351, 112 
+\bibitem[\protect\citeauthoryear{Bonvin et al.}{2017}]{bonvin17} Bonvin V., et al., 2017, MNRAS, 465, 4914
 \bibitem[\protect\citeauthoryear{Cardelli, Clayton, \& Mathis}{1989}]{cardelli89} Cardelli J.~A., Clayton G.~C., Mathis J.~S., 1989, ApJ, 345, 245 
 \bibitem[\protect\citeauthoryear{Chambers et al.}{2016}]{chambers16} Chambers K.~C., et al., 2016, arXiv, arXiv:1612.05560 
 \bibitem[\protect\citeauthoryear{Chen et al.}{2016}]{chen16} Chen G.~C.-F., et al., 2016, MNRAS, 462, 3457
+\bibitem[\protect\citeauthoryear{Claeskens \& Surdej}{2002}]{claeskens02} Claeskens J.-F., Surdej J., 2002, A\&ARv, 10, 263 
 \bibitem[\protect\citeauthoryear{da Cunha et al.}{2017}]{dacunha17} da Cunha E., et al., 2017, PASA, 34, e047 
 \bibitem[\protect\citeauthoryear{de Vaucouleurs}{1948}]{devaucouleurs48} de Vaucouleurs G., 1948, AnAp, 11, 247
+\bibitem[\protect\citeauthoryear{Faber \& Jackson}{1976}]{faber76} Faber S.~M., Jackson R.~E., 1976, ApJ, 204, 668 
 \bibitem[\protect\citeauthoryear{Falco et al.}{1999}]{falco99} Falco E.~E., et al., 1999, ApJ, 523, 617
+\bibitem[\protect\citeauthoryear{Flaugher et al.}{2015}]{flaugher15} Flaugher B., et al., 2015, AJ, 150, 150 
  \bibitem[\protect\citeauthoryear{Flewelling et al.}{2016}]{flewelling16} Flewelling H.~A., et al., 2016, arXiv, arXiv:1612.05243
 \bibitem[\protect\citeauthoryear{Foreman-Mackey et al.}{2013}]{foreman13} Foreman-Mackey D., Hogg D.~W., Lang D., Goodman J., 2013, PASP, 125, 306 
 \bibitem[\protect\citeauthoryear{Hunter}{2007}]{hunter07} Hunter, J.~D., et al. 2007, Computing in Science \& Engineering, 9, 3, 90-95
 \bibitem[\protect\citeauthoryear{Jean \& Surdej}{1998}]{jean98} Jean C., Surdej J., 1998, A\&A, 339, 729
 \bibitem[\protect\citeauthoryear{Keeton, Kochanek, \& Falco}{1998}]{keeton98} Keeton C.~R., Kochanek C.~S., Falco E.~E., 1998, ApJ, 509, 561 
+\bibitem[\protect\citeauthoryear{Lemon et al.}{2017}]{lemon17} Lemon C.~A., Auger M.~W., McMahon R.~G., Koposov S.~E., 2017, MNRAS, 472, 5023 
+\bibitem[\protect\citeauthoryear{Lindegren et al.}{2016}]{lindegren16} Lindegren L., et al., 2016, A\&A, 595, A4 
 \bibitem[\protect\citeauthoryear{Lucey et al.}{2017}]{lucey17}
 Lucey J.~R., Schechter P.~L., Smith R.~J., Anguita T., 2017, arXiv, arXiv:1711.02674
 \bibitem[\protect\citeauthoryear{Magnier et al.}{2016a}]{magnier16a} Magnier E.~A., et al., 2016a, arXiv, arXiv:1612.05240 
@@ -284,15 +285,25 @@ Lucey J.~R., Schechter P.~L., Smith R.~J., Anguita T., 2017, arXiv, arXiv:1711.0
 \bibitem[\protect\citeauthoryear{Nelder \& Mead}{1965}]{nelder65} Nelder, J.~A., Mead. R., 1965, The Computer Journal 7, 308-13
 \bibitem[\protect\citeauthoryear{Oguri}{2010}]{oguri10a} Oguri M., 2010, PASJ, 62, 1017
 \bibitem[\protect\citeauthoryear{Oguri \& Marshall}{2010}]{oguri10b} Oguri M., Marshall P.~J., 2010, MNRAS, 405, 2579 
+\bibitem[\protect\citeauthoryear{Oguri et al.}{2012}]{oguri12} Oguri M., et al., 2012, AJ, 143, 120
 \bibitem[\protect\citeauthoryear{Oliphant}{2007}]{oliphant07} Oliphant, T.~E., 2007, Computing in Science \& Engineering, 9, 10-20
 \bibitem[\protect\citeauthoryear{Ostrovski et al.}{2018}]{ostrovski18} Ostrovski F., et al., 2018, MNRAS, 473, L116 
-\bibitem[\protect\citeauthoryear{Rusu et al.}{2016}]{rusu16} Rusu C.~E., et al., 2016, MNRAS, 458, 2 
+\bibitem[\protect\citeauthoryear{Rusu et al.}{2016}]{rusu16} Rusu C.~E., et al., 2016, MNRAS, 458, 2
+ \bibitem[\protect\citeauthoryear{Rusu et al.}{2017}]{rusu17} Rusu C.~E., et al., 2017, MNRAS, 467, 4220 
+ \bibitem[\protect\citeauthoryear{Schechter et al.}{2014}]{schechter14} Schechter P.~L., Pooley D., Blackburne J.~A., Wambsganss J., 2014, ApJ, 793, 96 
 \bibitem[\protect\citeauthoryear{Schlafly \& Finkbeiner}{2011}]{schlafly11} Schlafly E.~F., Finkbeiner D.~P., 2011, ApJ, 737, 103 
 \bibitem[\protect\citeauthoryear{Shanks et al.}{2015}]{shanks15} Shanks T., et al., 2015, MNRAS, 451, 4238
 \bibitem[Sheth et al.(2003)]{sheth03} Sheth, R.~K., Bernardi, M., Schechter, P.~L., et al.\ 2003, \apj, 594, 225
 \bibitem[\protect\citeauthoryear{Skrutskie et al.}{1997}]{skrutskie97} Skrutskie M.~F., et al., 1997, ASSL, 210, 25 
 \bibitem[\protect\citeauthoryear{Sluse et al.}{2012}]{sluse12} Sluse D., Chantry V., Magain P., Courbin F., Meylan G., 2012, A\&A, 538, A99 
+\bibitem[\protect\citeauthoryear{Sluse et al.}{2017}]{sluse17} Sluse D., et al., 2017, MNRAS, 470, 4838
+\bibitem[\protect\citeauthoryear{Treu \& Marshall}{2016}]{treu16} Treu T., Marshall P.~J., 2016, A\&ARv, 24, 11  
+\bibitem[\protect\citeauthoryear{Williams, Agnello, \& Treu}{2017}]{williams17} Williams P., Agnello A., Treu T., 2017, MNRAS, 466, 3088 
+\bibitem[\protect\citeauthoryear{Wilson et al.}{2016}]{wilson16} Wilson M.~L., Zabludoff A.~I., Ammons S.~M., Momcheva I.~G., Williams K.~A., Keeton C.~R., 2016, ApJ, 833, 194
+\bibitem[\protect\citeauthoryear{Wong et al.}{2017}]{wong17} Wong K.~C., et al., 2017, MNRAS, 465, 4895 
 \bibitem[\protect\citeauthoryear{Yonehara, Hirashita, \& Richter}{2008}]{yonehara08} Yonehara A., Hirashita H., Richter P., 2008, A\&A, 478, 95
+\bibitem[\protect\citeauthoryear{York et al.}{2000}]{york00} York D.~G., et al., 2000, AJ, 120, 1579 
+
 \end{thebibliography}
 
 %%%%%%%%%%%%%%%%% APPENDICES %%%%%%%%%%%%%%%%%%%%%
