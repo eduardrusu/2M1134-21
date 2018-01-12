@@ -95,7 +95,7 @@ $^{4}$ IPMU\\
 
 % Abstract of the paper
 \begin{abstract}
-We present results of a search for gravitationally lensed quasar candidates in PanSTARRS1. We independently discovered three quadruply imaged systems, including 2M1134$-$2103, for which we obtain spectroscopy for the first time. The source quasar redshift is 2.74, \textbf{[more about spectroscopy]}. We perform a detailed mass modeling of this system using available archival imaging data, and find evidence that the unusually large shear responsible for the diamond-like shape can mainly be attributed to a faint companion $\sim4\arcsec$ away, and to a galaxy group $\sim30\arcsec$ away. We also set limits on the redshift of lensing galaxy, based on its brightness, the image separation, and an analysis of the observed flux ratios.
+We present results of a search for gravitationally lensed quasar candidates in PanSTARRS1. We independently discovered five quadruply imaged systems, including 2M1134$-$2103, for which we obtain spectroscopy for the first time. The source quasar redshift is 2.74, \textbf{[more about spectroscopy]}. We perform a detailed mass modeling of this system using available archival imaging data, and find evidence that the unusually large shear responsible for the diamond-like shape can mainly be attributed to a faint companion $\sim4\arcsec$ away, and to a galaxy group $\sim30\arcsec$ away. We also set limits on the redshift of lensing galaxy, based on its brightness, the image separation, and an analysis of the observed flux ratios.
 \end{abstract}
 
 % Select between one and six entries from the list of approved keywords.
@@ -108,27 +108,29 @@ gravitational lensing: strong -- quasars -- quasars: individual: 2M1134$-$2103
 
 \section{Introduction} 
 
-To date, 43\footnote{\url{http://masterlens.astro.utah.edu/}; also private communications} quadruple  (quad) and $\sim150$ double gravitationally lensed quasars are known. Their value as probes of cosmology and astrophysics has been explored observationally for the past four decades \citep[e.g., see reviews by][]{claeskens02,treu16}, yet their number is still a limiting factor for many focused studies \citep[e.g.,][]{oguri12,schechter14,bonvin17}. We are currently in a post-Sloan Digital Sky Survey \citep{york00} epoch when the large ongoing imaging surveys such as the Panoramic Survey Telescope and Rapid Response System \citep[Pan-STARRS1, hereafter PS1;][]{chambers16}, the Dark Energy Survey \citep{flaugher15} and the Hyper Suprime-Cam Subaru Strategic Program \citep{aihara17} do not (yet) have a spectroscopic counterpart. As a result, contemporary dedicated searches for lensed quasars need to rely on selecting their candidates by applying machine learning techniques such as artificial neural networks \citep{agnello15} or gaussian mixture models \citep{williams17} to multi-filter photometry catalogues in conjunction with pixel-by-pixel pattern recognition; by looking for flux and position offsets between these surveys and \textit{Gaia} \citep{lindegren16,lemon17,agnello17}; and/or by complementing these with variability information \citep{berghea17}. 
+To date, $\sim40$\footnote{\url{http://masterlens.astro.utah.edu/}; also private communications} quadruple  (quad) and $\sim120$ double gravitationally lensed quasars are known. Their value as probes of cosmology and astrophysics has been explored observationally for the past four decades \citep[e.g., see reviews by][]{claeskens02,treu16}, yet their number is still a limiting factor for many focused studies \citep[e.g.,][]{oguri12,schechter14,bonvin17}. We are currently in a post-Sloan Digital Sky Survey \citep[SDSS;][]{york00} epoch when the large ongoing imaging surveys such as the Panoramic Survey Telescope and Rapid Response System \citep[Pan-STARRS1, hereafter PS1;][]{chambers16}, the Dark Energy Survey \citep{flaugher15} and the Hyper Suprime-Cam Subaru Strategic Program \citep{aihara17} do not (yet) have a spectroscopic counterpart. As a result, contemporary dedicated searches for lensed quasars rely on selecting their candidates by applying machine learning techniques such as artificial neural networks \citep{agnello15} or gaussian mixture models \citep{williams17} to multi-filter photometry catalogues in conjunction with pixel-by-pixel pattern recognition; by looking for flux and position offsets between these surveys and \textit{Gaia} \citep{lindegren16,lemon17,agnello17}; and/or by complementing these with variability information \citep{berghea17}. 
 
-Encouraged by the serendipitous discovery by \citet{berghea17} of the first quad from PS1, we have begun a systematic search for lensed quasars inside this survey. Indeed, as the first PS1 data was released in December 2016, mining it for lensed quasars has only recently begun \citep[e.g.,][]{ostrovski18}, making it likely that other lensed quasars, including bright, large separation quads, are yet to be found. Indeed, given the PS1 sky coverage and depth, \citet{oguri10b} estimate that it contains $\sim2000$ lensed quasars, including 300 quads. 
+Encouraged by the serendipitous discovery by \citet{berghea17} of the first quad from PS1, PSOJ0147, we have begun a systematic search for lensed quasars inside this survey, by cross-correlating sources with the parent AGN catalogue of \citet{secrest15}. As the first PS1 data was released in December 2016, mining it for lensed quasars has only recently begun \citep[e.g.,][]{ostrovski18}, making it likely that other lensed quasars, including bright, large separation quads, are yet to be found. Indeed, given the PS1 sky coverage and depth, \citet{oguri10b} estimate that it contains $\sim2000$ lensed quasars, including 300 quads. 
 
-Recently, \citet[][hereafter Paper~1]{lucey17} have announced the discovery of a new bright, large-separation quad, 2M1134$-$2103. This was a serendipitous discovery, as part of a search for extended 2MASS \citep{skrutskie97} sources inside the PS1 footprint, to include as targets for the Taipan Galaxy Survey \citep{dacunha17}.  As part of our search, we have independently discovered this system based only on PS1 data. Here, we aim to present a more in-depth modeling of the archival imaging data, looking in particular to identify the cause for the unusually large shear inferred in Paper~1. In addition, we present for the first time spectroscopic data for this system. 
+Recently, \citet[][hereafter Paper~1]{lucey17} have announced the discovery of a new bright, large-separation quad, 2M1134$-$2103. This was a serendipitous discovery, as part of a search for extended 2MASS \citep{skrutskie97} sources inside the PS1 footprint, to include as targets for the Taipan Galaxy Survey \citep{dacunha17}. As part of our search, we have independently discovered this system. Here, we aim to present a more in-depth modeling of the archival imaging data, looking in particular to identify the cause for the unusually large shear inferred in Paper~1. In addition, we present for the first time spectroscopic data for this system. 
 
 The structure of this paper is as follows: in Section~\ref{sec:search} we describe our lensed quasar search technique and its current status. In Section~\ref{sec:imag} we describe our analysis of the archival imaging data of 2M1134$-$2103, and in Section~\ref{sec:spec} our newly acquired spectroscopic data. In Section~\ref{sec:lens} we present our mass modeling of 2M1134$-$2103, and provide plausible explanations for the unusually large shear. We conclude in Section~\ref{sec:conc}. Throughout, all quoted confidence levels are 68\%. 
 
 \section{A search for gravitationally lensed quasar candidates in Pan-STARRS1}
 \label{sec:search} 
 
-\textbf{[Start with a brief PS1 description. Present Ciprian's strategy leading to the independent discovery. Mention that Ciprian independently discovered another two quads, and include PS 0214+4618 which turned out to be a pair of stars. Present Ciprian's list of candidate doubles in the appendix?]}
+PS1 is a wide-field imaging system with a 1.8 m telescope and 7.7 deg$^2$ field of view, located on the summit of Haleakala in the Hawaiian island of Maui. The 1.4 Gpixel camera consists of 60 CCDs with pixel size of 0.256 arcsec \citep{ona08, ton09}. The first PS1 data release includes both images and aphotometry catalogue \citep{chambers16}. PS1 uses five SDSS-like filters (g$_{P1}$, r$_{P1}$, i$_{P1}$, z$_{P1}$, y$_{P1}$). The largest survey PS1 performs is the 3$\pi$ survey, covering the entire sky north of $-30\deg$ declination. 
 
-In the following sections, we focus on modeling imaging and spectroscopic data of 2M1134$-$2103.
+As we did for PSOJ0147, we start our search with the AGN candidates catalog of \citet{secrest15}, based on Mid-Infrared colors. We cross-correlate this catalog with the PS1 catalog and we impose the following selection criteria to restrict our sample to the best candidates: first, we remove candidates within 15 degrees of the galactic plane. Second, we keep those candidates which have at least two counterparts within the $2\arcsec$ radius cone search. At $1\arcsec$ separation PS1 has confusion problems, for example in PSOJ0147 only two sources were actually resolved by the PS1 pipeline (A and D). Finally, in order to eliminate globular clusters and similar crowded regions we impose the condition that there are no more than five counterparts within $20\arcsec$ radius. The final sample contains 8997 candidates.
+
+We downloaded post-stamp images using the cutout service available with the PS1 data release\footnote{\url{http://hla.stsci.edu/fitscutcgi_interface.html}} which were then inspected visually by one of us, CTB. \textbf{[how did Ciprian trim them down to so few candidates?]}. Finally, all of us graded the final remaining sample of \textbf{[XX]} candidates \textbf{[something about grading?]}. We rediscover a total of 5 quads from this sample: PSOJ0147, 2M1134-2103, HE 0435-1223,  \citep{wisotzki02}, SDSS J1433+6007 \citep{agnello18} and another one in Lemon et al. in prep (private communications). \textbf{[How about rediscovering doubles, such as from SDSS?]} Finally, we mention that other quads with bright lenses such as 2M1310-1714 (paper~1), are not included in our sample because the lens changes the infrared colors that the \citet{secrest15} AGN catalog is based on. We present our complete current list of gravitationally lensed quasar candidates which survived our visual examination in Section~\ref{append}, together with our comments. In the following sections, we focus on modeling imaging and spectroscopic data of 2M1134$-$2103.
 
 \section{Reduction and morphological modeling of the 2M1134$-$2103 imaging data}
 \label{sec:imag} 
 
 Paper~1 reports relative astrometry of the four quasar images of 2M1134$-$2103, measured from VLT-ATLAS \citep{shanks15} data. As the VLT-ATLAS is not publicly accessible, we instead make use of PS1 archival data. While the VLT-ATLAS data has better seeing ($0.72\arcsec$), the PS1 data is deeper. The processing of the archival data \citep{flewelling16} is described in \citep{magnier16a}, and includes removal of the instrumental signature, image coaddition, as well as photometric and astrometric calibration \citep{magnier16b}. 2M1134$-$2103 is clearly seen in Fig. 1 of Paper~1 to consist of four blue point sources. Fig. 2 of Paper~1 shows that the lensing galaxy in 2M1134$-$2103 can be convincingly identified in the near infrared imaging data from the VISTA Hemisphere Survey \citep[hereafter VHS;][]{mcmahon13}. The VHS catalogue also deblends the system into all four quasar images, whereas the PS1 catalogue only deblends the three brightest ones. Here, we independently model the PS1 $grizy$ and VHS $YJKs$ images.
 
-We obtained from the PS1 and VHS archives $180\arcsec\times180\arcsec$ cutouts around 2M1134$-$2103 in all available filters, large enough to contain stars to model the point-spread function (PSF) and to determine the image orientation. We subtracted the sky background from the VHS images using \texttt{SExtractor} \citep{bertin96}, and resampled all images with \texttt{Swarp} \citep{bertin02} to a common orientation. We measured final pixel scales with \texttt{Scamp} \citep{bertin06}.
+For our detailed modeling of 2M1134$-$2103 we downloaded from the PS1 and VHS archives $180\arcsec\times180\arcsec$ cutouts around the system in all available filters, large enough to contain stars to model the point-spread function (PSF) and to determine the image orientation. We subtracted the sky background from the VHS images using \texttt{SExtractor} \citep{bertin96}, and resampled all images with \texttt{Swarp} \citep{bertin02} to a common orientation. We measured final pixel scales with \texttt{Scamp} \citep{bertin06}.
 
 We find that modeling the quasar images using nearby stars as PSFs results in significant residuals, which could affect the image flux measurements and the characterization of the lensing galaxy. We therefore use \texttt{hostlens} \citep{rusu16}, which can model an arbitrary number of point-like and extended sources using a common PSF, fitted to the data as a sum of two concentric Moffat \citep{moffat69} profiles. This improves the fitting in all bands. To remove residuals still remaining at the centers of the three bright quasar images in the $rizYJKs$ bands, we use the PSF reconstruction technique described in \citet{chen16}, with the best-fit analytical PSF as a starting point. This technique reconstructs the PSF iteratively, on a grid of pixels, under the assumption that it does not vary across the quasar images. The remaining residuals at the location of the quasar images are negligible, as can be seen in Fig.~\ref{fig:hostlens}.
 
@@ -223,7 +225,7 @@ While the lens redshift inferred above is precise, intrinsic variability, microl
 \section{Conclusions and Future Works}
 \label{sec:conc} 
 
-We have started a search for gravitationally lensed quasars in PS1. \textbf{[Add more detail.]} We have  independently discovered three large separation quads, including 2M1134$-$2103. We present for the first time spectroscopy of this system, confirming it as a lensed quasar with source redshift 2.74. \textbf{[Add more spectroscopy detail.]} The image flux ratios show a monotonic dependence on wavelength, which we use to estimate the lens redshift, under the assumption that the dependence is caused by extinction. 
+We have begun a search for gravitationally lensed quasars in PS1, based on visual examination of cutouts around the \citet{secrest15} AGN source catalogue. We present our complete list of candidates in Section~\ref{append}. Our intent is that by publishing our candidates, we will expedite the gathering of follow-up observations by the interested community. As part of our search, we have independently discovered five quads, including 2M1134$-$2103. We present for the first time spectroscopy of this system, confirming it as a lensed quasar with source redshift 2.74. \textbf{[Add more spectroscopy detail.]} The image flux ratios show a monotonic dependence on wavelength, which we use to estimate the lens redshift, under the assumption that the dependence is caused by extinction. 
 
 Our mass modeling confirms that 2M1134$-$2103 is affected by large shear, for which we identify two potential sources: a group of galaxies at $z\sim0.7$, $30\arcsec$ from the lens, and another faint companion $\sim4\arcsec$ away. Future multi-object spectroscopy is require to determine whether these are part of a larger cluster, or physically associated with the lens. The large image separation, brightness and estimated time delays ranging from several days to several months, depending on the lens redshift, make this a valuable system to use for cosmography \citep[e.g.,][]{bonvin17}, provided that the environment can be characterized with future, deep imaging and spectroscopy \citep[e.g.,][]{sluse17,rusu17,wilson16}. High resolution Hubble Space Telescope or adaptive optics imaging is necessary to constrain the morphology of the lensing galaxy, and to further constrain the mass models using the expected extended Einstein ring \citep[e.g.,][]{chen16,wong17}. 
 
@@ -251,6 +253,7 @@ The authors recognize and acknowledge the very significant cultural role and rev
 \bibitem[\protect\citeauthoryear{Astropy Collaboration et al.}{2013}]{astropy13} Astropy Collaboration, et al., 2013, A\&A, 558, A33 
 \bibitem[\protect\citeauthoryear{Agnello et al.}{2015}]{agnello15} Agnello A., Kelly B.~C., Treu T., Marshall P.~J., 2015, MNRAS, 448, 1446 
 \bibitem[\protect\citeauthoryear{Agnello et al.}{2017}]{agnello17} Agnello A., et al., 2017, arXiv, arXiv:1711.03971 
+\bibitem[\protect\citeauthoryear{Agnello et al.}{2018}]{agnello18} Agnello A., Grillo C., Jones T., Treu T., Bonamigo M., Suyu S.~H., 2018, MNRAS, 474, 3391
 \bibitem[Aihara et al.(2017)]{aihara17} Aihara, H., Armstrong, R., Bickerton, S., et al.\ 2017, arXiv:1702.08449 
 \bibitem[\protect\citeauthoryear{Auger et al.}{2009}]{auger09} Auger M.~W., Treu T., Bolton A.~S., Gavazzi R., Koopmans L.~V.~E., Marshall P.~J., Bundy K., Moustakas L.~A., 2009, ApJ, 705, 1099 
 \bibitem[\protect\citeauthoryear{Ben{\'{\i}}tez}{2000}]{benitez00} Ben{\'{\i}}tez N., 2000, ApJ, 536, 571
@@ -274,6 +277,7 @@ The authors recognize and acknowledge the very significant cultural role and rev
 \bibitem[\protect\citeauthoryear{Hunter}{2007}]{hunter07} Hunter, J.~D., et al. 2007, Computing in Science \& Engineering, 9, 3, 90-95
 \bibitem[\protect\citeauthoryear{Jean \& Surdej}{1998}]{jean98} Jean C., Surdej J., 1998, A\&A, 339, 729
 \bibitem[\protect\citeauthoryear{Keeton, Kochanek, \& Falco}{1998}]{keeton98} Keeton C.~R., Kochanek C.~S., Falco E.~E., 1998, ApJ, 509, 561 
+\bibitem[\protect\citeauthoryear{Lee}{2017}]{lee17} Lee C.-H., 2017, A\&A, 605, L8 
 \bibitem[\protect\citeauthoryear{Lemon et al.}{2017}]{lemon17} Lemon C.~A., Auger M.~W., McMahon R.~G., Koposov S.~E., 2017, MNRAS, 472, 5023 
 \bibitem[\protect\citeauthoryear{Lindegren et al.}{2016}]{lindegren16} Lindegren L., et al., 2016, A\&A, 595, A4 
 \bibitem[\protect\citeauthoryear{Lucey et al.}{2017}]{lucey17}
@@ -283,23 +287,30 @@ Lucey J.~R., Schechter P.~L., Smith R.~J., Anguita T., 2017, arXiv, arXiv:1711.0
 \bibitem[\protect\citeauthoryear{McMahon et al.}{2013}]{mcmahon13} McMahon R.~G., Banerji M., Gonzalez E., Koposov S.~E., Bejar V.~J., Lodieu N., Rebolo R., VHS Collaboration, 2013, Msngr, 154, 35
 \bibitem[\protect\citeauthoryear{Moffat}{1969}]{moffat69} Moffat A.~F.~J., 1969, A\&A, 3, 455
 \bibitem[\protect\citeauthoryear{Nelder \& Mead}{1965}]{nelder65} Nelder, J.~A., Mead. R., 1965, The Computer Journal 7, 308-13
+\bibitem[Onaka \& al.(2008)]{ona08} Onaka P., Tonry J.~L., Isani S., Lee A., Uyeshiro R., Rae C., Robertson L., Ching G., Proc.\ 2008, \procspie, 7014, 12
 \bibitem[\protect\citeauthoryear{Oguri}{2010}]{oguri10a} Oguri M., 2010, PASJ, 62, 1017
 \bibitem[\protect\citeauthoryear{Oguri \& Marshall}{2010}]{oguri10b} Oguri M., Marshall P.~J., 2010, MNRAS, 405, 2579 
 \bibitem[\protect\citeauthoryear{Oguri et al.}{2012}]{oguri12} Oguri M., et al., 2012, AJ, 143, 120
 \bibitem[\protect\citeauthoryear{Oliphant}{2007}]{oliphant07} Oliphant, T.~E., 2007, Computing in Science \& Engineering, 9, 10-20
 \bibitem[\protect\citeauthoryear{Ostrovski et al.}{2018}]{ostrovski18} Ostrovski F., et al., 2018, MNRAS, 473, L116 
+\bibitem[\protect\citeauthoryear{Rubin et al.}{2017}]{rubin17} Rubin K.~H.~R., et al., 2017, arXiv, arXiv:1707.05873 
 \bibitem[\protect\citeauthoryear{Rusu et al.}{2016}]{rusu16} Rusu C.~E., et al., 2016, MNRAS, 458, 2
  \bibitem[\protect\citeauthoryear{Rusu et al.}{2017}]{rusu17} Rusu C.~E., et al., 2017, MNRAS, 467, 4220 
  \bibitem[\protect\citeauthoryear{Schechter et al.}{2014}]{schechter14} Schechter P.~L., Pooley D., Blackburne J.~A., Wambsganss J., 2014, ApJ, 793, 96 
 \bibitem[\protect\citeauthoryear{Schlafly \& Finkbeiner}{2011}]{schlafly11} Schlafly E.~F., Finkbeiner D.~P., 2011, ApJ, 737, 103 
+\bibitem[Secrest et al.(2015)]{secrest15} Secrest, N.~J., Dudik, R.~P., Dorland, B.~N., et al.\ 2015, \apjs, 221, 12 
 \bibitem[\protect\citeauthoryear{Shanks et al.}{2015}]{shanks15} Shanks T., et al., 2015, MNRAS, 451, 4238
 \bibitem[Sheth et al.(2003)]{sheth03} Sheth, R.~K., Bernardi, M., Schechter, P.~L., et al.\ 2003, \apj, 594, 225
 \bibitem[\protect\citeauthoryear{Skrutskie et al.}{1997}]{skrutskie97} Skrutskie M.~F., et al., 1997, ASSL, 210, 25 
 \bibitem[\protect\citeauthoryear{Sluse et al.}{2012}]{sluse12} Sluse D., Chantry V., Magain P., Courbin F., Meylan G., 2012, A\&A, 538, A99 
 \bibitem[\protect\citeauthoryear{Sluse et al.}{2017}]{sluse17} Sluse D., et al., 2017, MNRAS, 470, 4838
+\bibitem[Tonry \& Onaka(2008)]{ton09} Tonry J., Onaka P.\ 2009, in Ryan S., ed., 
+Proceedings of the Advanced Maui Optical and Space Surveillance Technologies Conference.
+The Maui Economic Development Board, Kihei, HI, p. E40
 \bibitem[\protect\citeauthoryear{Treu \& Marshall}{2016}]{treu16} Treu T., Marshall P.~J., 2016, A\&ARv, 24, 11  
 \bibitem[\protect\citeauthoryear{Williams, Agnello, \& Treu}{2017}]{williams17} Williams P., Agnello A., Treu T., 2017, MNRAS, 466, 3088 
 \bibitem[\protect\citeauthoryear{Wilson et al.}{2016}]{wilson16} Wilson M.~L., Zabludoff A.~I., Ammons S.~M., Momcheva I.~G., Williams K.~A., Keeton C.~R., 2016, ApJ, 833, 194
+\bibitem[Wisotzki et al.(2002)]{wisotzki02} Wisotzki, L., Schechter, P.~L., Bradt, H.~V., Heinm{\"u}ller, J., \& Reimers, D.\ 2002, \aap, 395, 17 
 \bibitem[\protect\citeauthoryear{Wong et al.}{2017}]{wong17} Wong K.~C., et al., 2017, MNRAS, 465, 4895 
 \bibitem[\protect\citeauthoryear{Yonehara, Hirashita, \& Richter}{2008}]{yonehara08} Yonehara A., Hirashita H., Richter P., 2008, A\&A, 478, 95
 \bibitem[\protect\citeauthoryear{York et al.}{2000}]{york00} York D.~G., et al., 2000, AJ, 120, 1579 
@@ -311,6 +322,32 @@ Lucey J.~R., Schechter P.~L., Smith R.~J., Anguita T., 2017, arXiv, arXiv:1711.0
 \appendix
 
 \section{[List of candidates?]}
+\label{append}
+
+\begin{table*}
+%\rotatebox{90}{
+ \centering
+ \begin{minipage}{155mm}
+  \caption{List of gravitationally lensed quasar candidates identified by our method}
+  \begin{tabular}{@{}llll@{}}
+  \hline 
+$\alpha$ & $\delta$ & components & notes \\ 
+ \hline
+ $021412$ & $+461826$ & 2 & two point sources separate by $2.3\arcsec$; NIRC2 adaptive optics imaging reveals \\
+  & & & a galaxy in between, but ESI spectroscopy shows they are stars  \\
+$218.345$ & $60.12038$ & 4 & \citet{agnello18} \\
+$26.79244$ & $46.51217$ & 4 & PSOJ0147; \citet{berghea17,rubin17,lee17} \\
+$173.6691$ & $-21.05643$ & 4 & 2M1134$-$2103; Paper~1 \\
+$69.5616$ & $-12.28748$ & 4 & \citet{wisotzki02} \\
+\hline
+\end{tabular}
+\\ 
+{\footnotesize \textbf{[Add the rest after we grade them. Sexagesimal? Perhaps move to the main text rather than in the appendix?]} }
+%\bigskip
+\label{tab:data}
+\end{minipage}
+\end{table*}
+
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
