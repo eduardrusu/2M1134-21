@@ -133,7 +133,31 @@ PS1 is a wide-field imaging system with a 1.8 m telescope and 7.7 deg$^2$ field 
 
 As we did for PSOJ0147, we start our search with the AGN candidates catalog of \citet{secrest15}, based on Mid-Infrared colors. We cross-correlate this catalog with the PS1 catalog and {\bf how many candidates after cross-matching?} we impose the following selection criteria to restrict our sample to the best candidates: first, we remove candidates within 15 degrees of the galactic plane. Second, we keep those candidates which have at least two counterparts within the $2\arcsec$ radius cone search. {\bf XXX candidates passed these criteria.} [{\bf what is the point of the following sentence? If this is a justification for the 2arcsec radius search, then its not required } At $1\arcsec$ separation PS1 has confusion problems, for example in PSOJ0147 only two sources were actually resolved by the PS1 pipeline (A and D).] Finally, in order to eliminate globular clusters and similar crowded regions we impose the condition that there are no more than five counterparts within $20\arcsec$ radius. The final sample contains 8997 candidates.
 
-We downloaded post-stamp images {\bf of the 8997 candidates} using the PS1 cutout service\footnote{\url{http://hla.stsci.edu/fitscutcgi_interface.html}} which were then inspected visually by one of the authors (CTB). \textbf{[how did Ciprian trim them down to so few candidates? Please list the criteria that were used to reject poor candidates]}. Finally, XXX of the authors graded remaining sample of \textbf{[XX]} candidates \textbf{[something about grading?]}. We rediscover a total of 5 known quads: PSOJ0147, 2M1134-2103, HE~0435-1223,  \citep{wisotzki02}, SDSS~J1433+6007 \citep{agnello18} and another one in Lemon et al. in prep (private communications). \textbf{[How about rediscovering doubles, such as from SDSS?]} Finally, we note that other quads with bright lenses such as 2M1310-1714 (paper~1), are not included in our sample because the lens light contaminates the infrared colors that the \citet{secrest15} AGN catalog is based on. We present our complete current list of gravitationally lensed quasar candidates which survived our visual examination in Section~\ref{append}, together with our comments. In the following sections, we focus on modeling imaging and spectroscopic data of 2M1134$-$2103.
+We downloaded post-stamp images {\bf of the 8997 candidates} using the PS1 cutout service\footnote{\url{http://hla.stsci.edu/fitscutcgi_interface.html}} which were then inspected visually by three of the authors (CTB, ES and GJT). \textbf{[how did Ciprian trim them down to so few candidates? Please list the criteria that were used to reject poor candidates]}. Finally, XXX of the authors graded remaining sample of \textbf{[XX]} candidates \textbf{[something about grading?]}. We rediscover a total of 5 known quads: PSOJ0147, 2M1134-2103, HE~0435-1223,  \citep{wisotzki02}, SDSS~J1433+6007 \citep{agnello18} and another one in Lemon et al. in prep (private communications). \textbf{[How about rediscovering doubles, such as from SDSS?]} Finally, we note that other quads with bright lenses such as 2M1310-1714 (paper~1), are not included in our sample because the lens light contaminates the infrared colors that the \citet{secrest15} AGN catalog is based on. We present our complete current list of gravitationally lensed quasar candidates which survived our visual examination in Table~\ref{tab:cand}, together with our comments. In the following sections, we focus on modeling imaging and spectroscopic data of 2M1134$-$2103.
+
+\begin{table*}
+%\rotatebox{90}{
+ \centering
+ \begin{minipage}{155mm}
+  \caption{List of gravitationally lensed quasar candidates identified by our method}
+  \begin{tabular}{@{}lllll@{}}
+  \hline 
+$\alpha$ & $\delta$ & components & grade & notes \\ 
+ \hline
+ $021412$ & $+461826$ & 2 & & two point sources separate by $2.3\arcsec$; NIRC2 adaptive optics imaging reveals \\
+  & & & & a galaxy in between, but ESI spectroscopy shows they are stars  \\
+$218.345$ & $60.12038$ & 4 & & \citet{agnello18} \\
+$26.79244$ & $46.51217$ & 4 & & PSOJ0147; \citet{berghea17,rubin17,lee17} \\
+$173.6691$ & $-21.05643$ & 4 & & 2M1134$-$2103; Paper~1 \\
+$69.5616$ & $-12.28748$ & 4 & & \citet{wisotzki02} \\
+\hline
+\end{tabular}
+\\ 
+{\footnotesize \textbf{[Add the rest after we grade them. Coordinates are J2000.]} }
+%\bigskip
+\label{tab:cand}
+\end{minipage}
+\end{table*}
 
 \section{Reduction and morphological modeling of the 2M1134$-$2103 imaging data}
 \label{sec:imag} 
@@ -186,7 +210,7 @@ $Ks$ (20.1) & $15.34\pm0.006$ & $15.13\pm0.006$ & $15.19\pm0.009$ & $16.81\pm0.0
 \section{Spectroscopy with the Keck Telescope}
 \label{sec:spec} 
 
-\textbf{[Available data, reduction and analysis. Source redshift 2.74, not far from the Paper~1 estimate of $\sim3.5$ based on PS1 colors. Lens redshift? Other features? Mention that both A and AD are combinations of A+D, and A is not centered on the slit. A and AD are different because of orthogonal slit placements and differential refraction because ESI does not have an ADC. Indeed, A/AD varies linearly, consistent with wavelenth-dependent flux losses (Fig. \ref{fig:specratio}) ]}
+\textbf{[Available data, reduction and analysis. Source redshift 2.74, not far from the Paper~1 estimate of $\sim3.5$ based on PS1 colors. Lens redshift? Other features? Some absorption lines are atmospherical. Mention that both A and AD are combinations of A+D, and A is not centered on the slit. A and AD are different because of orthogonal slit placements and differential refraction because ESI does not have an ADC. Indeed, A/AD varies linearly, consistent with wavelenth-dependent flux losses (Fig. \ref{fig:specratio}) ]}
 
 \section{Gravitational lens mass modeling and the source of shear} 
 \label{sec:lens} 
@@ -343,33 +367,8 @@ The Maui Economic Development Board, Kihei, HI, p. E40
 
 \appendix
 
-\section{[List of candidates?]}
-\label{append}
-
-\begin{table*}
-%\rotatebox{90}{
- \centering
- \begin{minipage}{155mm}
-  \caption{List of gravitationally lensed quasar candidates identified by our method}
-  \begin{tabular}{@{}llll@{}}
-  \hline 
-$\alpha$ & $\delta$ & components & notes \\ 
- \hline
- $021412$ & $+461826$ & 2 & two point sources separate by $2.3\arcsec$; NIRC2 adaptive optics imaging reveals \\
-  & & & a galaxy in between, but ESI spectroscopy shows they are stars  \\
-$218.345$ & $60.12038$ & 4 & \citet{agnello18} \\
-$26.79244$ & $46.51217$ & 4 & PSOJ0147; \citet{berghea17,rubin17,lee17} \\
-$173.6691$ & $-21.05643$ & 4 & 2M1134$-$2103; Paper~1 \\
-$69.5616$ & $-12.28748$ & 4 & \citet{wisotzki02} \\
-\hline
-\end{tabular}
-\\ 
-{\footnotesize \textbf{[Add the rest after we grade them. Sexagesimal? Perhaps move to the main text rather than in the appendix?]} }
-%\bigskip
-\label{tab:data}
-\end{minipage}
-\end{table*}
-
+%\section{[List of candidates?]}
+%\label{append}
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
