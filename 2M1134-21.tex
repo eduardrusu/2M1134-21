@@ -215,6 +215,37 @@ $Ks$ (20.1) & $15.34\pm0.006$ & $15.13\pm0.006$ & $15.19\pm0.009$ & $16.81\pm0.0
 \section{Spectroscopy with the Keck Telescope}
 \label{sec:spec} 
 
+The 2M1134$-$2103 lens system was observed with the Echellette
+Spectrograph and Imager \citep[ESI;][]{esi} on the night of 2017 Nov
+18 UT.  The observations utilized a slit with a width of
+1$^{\prime\prime}$ and the cross-dispersed echellette mode of the
+spectrograph, which provides a constant dispersion of roughly
+11.5~km~sec$^{-1}$~pix$^{-1}$ over a wavelength range of approximately
+3900 to 1100~\AA.  Two slit position angles were used, one oriented at
+$+46.7^\circ$ (N through E) in order to go across lensed images B and
+C (henceforth the ``BC slit'') and one oriented at $-42.3^\circ$ to
+cover images A and D (the ``AD slit'').  We obtained three 600~s exposures
+through the BC slit and four 600~s exposures through the AD slit.
+
+We calibrated the data using a custom pipeline written in python.  The
+pipeline does a flat-field correction, rectifies the two dimensional
+spectra, does the wavelength calibration using both arc lamp and night
+sky emission lines, and subtracts the sky emission.  The calibrated data
+that were obtained with the BC slit show three clearly separated traces
+[FIGURE??], which we identify with lensed components B, A$+$D$+$G, and C.
+Based on the imaging, we expect that the emission from image A completely
+dominates the central trace.  We defined three separate apertures that
+were used to extract the spectra.  The extraction utilized a second
+python pipeline that combines the data from each of the 10 spectral
+orders and applies a response correction based on observations of a
+spectrophotometric standard, in this case Feige~110.  
+
+The spectra of B, C, and A$+$D$+$G are shown in Figure~\ref{fig:3spec}. 
+The three spectra all show clear broad emission lines that, furthermore,
+are all indicative of quasar at a redshift of $z_{\rm src} \sim 2.77$.  
+Thus, the ESI spectra are fully consistent with the interpretation of 
+2M1134$-$2103 as a quadruply-imaged lensed quasar system.
+
 \textbf{[Available data, reduction and analysis. Source redshift 2.74, not far from the Paper~1 estimate of $\sim3.5$ based on PS1 colors. Lens redshift? Other features? Some absorption lines are atmospherical. Mention that both A and AD are combinations of A+D, and A is not centered on the slit. A and AD are different because of orthogonal slit placements and differential refraction because ESI does not have an ADC. Indeed, A/AD varies linearly, consistent with wavelenth-dependent flux losses (Fig. \ref{fig:specratio}) ]}
 
 \section{Gravitational lens mass modeling and the source of shear} 
