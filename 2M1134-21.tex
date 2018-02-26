@@ -216,12 +216,12 @@ $Ks$ (20.1) & $15.34\pm0.006$ & $15.13\pm0.006$ & $15.19\pm0.009$ & $16.81\pm0.0
 \label{sec:spec} 
 
 The 2M1134$-$2103 lens system was observed with the Echellette
-Spectrograph and Imager \citep[ESI;][]{esi} on the night of 2017 Nov
+Spectrograph and Imager \citep[ESI;][]{ESI} on the night of 2017 Nov
 18 UT.  The observations utilized a slit with a width of
 1$^{\prime\prime}$ and the cross-dispersed echellette mode of the
 spectrograph, which provides a constant dispersion of roughly
 11.5~km~sec$^{-1}$~pix$^{-1}$ over a wavelength range of approximately
-3900 to 1100~\AA.  Two slit position angles were used, one oriented at
+3900 to 11000~\AA.  Two slit position angles were used, one oriented at
 $+46.7^\circ$ (N through E) in order to go across lensed images B and
 C (henceforth the ``BC slit'') and one oriented at $-42.3^\circ$ to
 cover images A and D (the ``AD slit'').  We obtained three 600~s exposures
@@ -230,21 +230,64 @@ through the BC slit and four 600~s exposures through the AD slit.
 We calibrated the data using a custom pipeline written in python.  The
 pipeline does a flat-field correction, rectifies the two dimensional
 spectra, does the wavelength calibration using both arc lamp and night
-sky emission lines, and subtracts the sky emission.  The calibrated data
-that were obtained with the BC slit show three clearly separated traces
-[FIGURE??], which we identify with lensed components B, A$+$D$+$G, and C.
-Based on the imaging, we expect that the emission from image A completely
-dominates the central trace.  We defined three separate apertures that
-were used to extract the spectra.  The extraction utilized a second
-python pipeline that combines the data from each of the 10 spectral
-orders and applies a response correction based on observations of a
-spectrophotometric standard, in this case Feige~110.  
+sky emission lines, and subtracts the sky emission.  The calibrated
+data for both slits are shown in Fig.~\ref{fig:2dspec}.  In the AD
+slit, the two-dimensional spectra show one bright trace that is
+heavily blended with a much fainter trace, while the BC slit shows
+three clearly separated traces.  We identify the three traces in the
+BC slit with lensed components B, A$+$D$+$G, and C.  Based on the
+imaging, we expect that the emission from image A completely dominates
+the central trace.  
 
-The spectra of B, C, and A$+$D$+$G are shown in Figure~\ref{fig:3spec}. 
-The three spectra all show clear broad emission lines that, furthermore,
-are all indicative of quasar at a redshift of $z_{\rm src} \sim 2.77$.  
-Thus, the ESI spectra are fully consistent with the interpretation of 
-2M1134$-$2103 as a quadruply-imaged lensed quasar system.
+\begin{figure*}
+\includegraphics[width=0.8\textwidth]{figures/2M1134_2dspec.eps}
+\caption{Examples of the calibrated and sky-subtracted spectra obtained with
+Keck/ESI.  Data are from the AD slit (top) and the BC slit (bottom), with
+spectra showing a portion of the fifth of ten spectral orders recorded
+by the spectrograph.} 
+\label{fig:2dspec}
+\end{figure*}
+
+We extracted one-dimensional spectra from the exposures on both slits
+using a second python pipeline that extracts the spectra from each
+spectral order, applies a response correction based on observations of
+a spectrophotometric standard, in this case Feige~110, and finally
+combines the data from each of the 10 spectral orders into one final
+spectrum.  For the AD slit, we only extracted one aperture that we
+identify with a blend of A, D, and G, while for the BC slit we
+extracted separate apertures that we identify with components B,
+A$+$D$+$G, and C.  Note that the AD slit may very well contain
+significant scattered light from components B and C.  The extracted
+spectra are shown in Figure~\ref{fig:3spec} and all show clear broad
+emission lines that, furthermore, are all indicative of quasar at a
+redshift of $z_{\rm src} \sim 2.77$.  Thus, the ESI spectra are fully
+consistent with the interpretation of 2M1134$-$2103 as a
+quadruply-imaged lensed quasar system.  
+
+In addition to the broad emission lines, all of the spectra show a
+number of absorption lines.  In the range 5000--7500\AA, these
+correspond to absorption features of Fe and Mg, and are consistent
+with two separate absorption systems at $z_{\rm abs,1} = 1.554$ and
+$z_{\rm abs,2} = 1.481$.  The first system has stronger lines in the
+A$+$D$+$G and B spectra, while the second is stronger in the image C
+spectrum.  Although it is possible that these systems may be 
+associated with the primary lensing galaxy in this system, the
+narrowness of the lines makes this interpretation unlikely.  A
+much stronger indication of the lensing galaxy would be the detection
+of stellar lines, such as the Ca{\sc II} H and K lines, with widths
+consistent with velocity dispersions of $>$100~km s$^{-1}$, i.e.,
+consistent with a massive lensing galaxy.
+
+\begin{figure}
+\includegraphics[width=\columnwidth]{figures/2M1134_3panel_src.eps}
+\caption{Extracted ESI spectra. {\bf [Top]} the combined
+light from lensed components A and D, plus any emission from the lensing
+galaxy.  The green spectrum was extracted from the AD slit, while the blue
+spectrum was extracted from the BC slit.  {\bf [Middle]} Spectrum of
+component B, extracted from the BC slit.  {\bf [Bottom]} Spectrum of
+component C, extracted from the BC slit.} 
+\label{fig:3spec}
+\end{figure}
 
 \textbf{[Available data, reduction and analysis. Source redshift 2.74, not far from the Paper~1 estimate of $\sim3.5$ based on PS1 colors. Lens redshift? Other features? Some absorption lines are atmospherical. Mention that both A and AD are combinations of A+D, and A is not centered on the slit. A and AD are different because of orthogonal slit placements and differential refraction because ESI does not have an ADC. Indeed, A/AD varies linearly, consistent with wavelenth-dependent flux losses (Fig. \ref{fig:specratio}) ]}
 
@@ -380,6 +423,7 @@ Lucey J.~R., Schechter P.~L., Smith R.~J., Anguita T., 2017, arXiv, arXiv:1711.0
 \bibitem[\protect\citeauthoryear{Schlafly \& Finkbeiner}{2011}]{schlafly11} Schlafly E.~F., Finkbeiner D.~P., 2011, ApJ, 737, 103 
 \bibitem[Secrest et al.(2015)]{secrest15} Secrest, N.~J., Dudik, R.~P., Dorland, B.~N., et al.\ 2015, \apjs, 221, 12 
 \bibitem[\protect\citeauthoryear{Shanks et al.}{2015}]{shanks15} Shanks T., et al., 2015, MNRAS, 451, 4238
+\bibitem[\protect\citeauthoryear{Sheinis et al.}{2002}]{ESI} Sheinis A.~I., Bolte M., Epps H.~W., Kibrick R.~I., Miller J.~S., Radovan M.~V., Bigelow B.~C., Sutin B.~M., 2002, PASP, 114, 851 
 \bibitem[Sheth et al.(2003)]{sheth03} Sheth, R.~K., Bernardi, M., Schechter, P.~L., et al.\ 2003, \apj, 594, 225
 \bibitem[\protect\citeauthoryear{Skrutskie et al.}{1997}]{skrutskie97} Skrutskie M.~F., et al., 1997, ASSL, 210, 25 
 \bibitem[\protect\citeauthoryear{Sluse et al.}{2012}]{sluse12} Sluse D., Chantry V., Magain P., Courbin F., Meylan G., 2012, A\&A, 538, A99 
