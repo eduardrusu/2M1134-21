@@ -42,6 +42,7 @@
 \usepackage{graphicx}	% Including figure files
 \usepackage{amsmath}	% Advanced maths commands
 \usepackage{amssymb}	% Extra maths symbols
+\usepackage{longtable}
 
 % the lines below fix the error "pdfendlink ended up in different nesting level than \pdfstartlink", which causes crash when two column references are broken into multiple pages
 \usepackage{etoolbox}
@@ -140,6 +141,9 @@ We rediscover a total of 5 known quads: PSOJ0147, 2M1134-2103, HE~0435-1223,  \c
 We present our current list of gravitationally lensed quasar candidates which survived visual examination in Table~\ref{tab:cand}, together with our comments. In the following sections, we focus on modeling imaging and spectroscopic data of 2M1134$-$2103.
 
 \begin{table*}
+  \scriptsize
+  %\footnotesize
+  %\tiny
 %\rotatebox{90}{
  \centering
  \begin{minipage}{155mm}
@@ -148,7 +152,7 @@ We present our current list of gravitationally lensed quasar candidates which su
   \hline 
 $\alpha$ & $\delta$ & comp. & $i$ & sep. & grade & notes \\ 
  \hline
- $69.5616$ & $-12.28748$ & 5 & 17.33$^a$ & 2.6 & 9 & four objects surrounding inner component;  \\
+ $69.5616$ & $-12.28748$ & 5 & 17.33$^1$ & 2.6 & 9 & four objects surrounding inner component;  \\
     & & & & & & known quad HE 0435-1223 \citep{wisotzki02} \\
   $26.79244$ & $+46.51217$ & 4 & 15.58 & 3.8 & 9 & four point sources in a quad cusp configuration; known quad  \\
    & & & & & & PSOJ0147 \citep{berghea17,rubin17,lee17,lee18} \\
@@ -170,13 +174,13 @@ $155.98431$	& $+70.89381$ & 3 & 16.41 & 2.2 & 6 & similar color pair + red inner
 
 $173.85610$	& $-25.09777$ & 3 & 12.79 & 5.4 & 5 & similar color pair + red inner component \\
 $85.37927$	& $-24.12785$ & 3 & 15.37 & 6.1 & 5 & similar color pair + red inner component \\
-$229.46772$	& $+13.93869$ & 2 & 15.73$^a$ & 1.0 & 5 & similar color pair \\
+$229.46772$	& $+13.93869$ & 2 & 15.73$^1$ & 1.0 & 5 & similar color pair \\
 
-$21.64250$	& $-29.26130$ & 3 & 14.93$^a$ & 1.5 & 4 & similar color pair + faint red object \\
+$21.64250$	& $-29.26130$ & 3 & 14.93$^1$ & 1.5 & 4 & similar color pair + faint red object \\
 $76.77962$	& $-20.14838$ & 3 & 16.05 & 2.1 & 4 & similar color pair + faint red object \\
 $82.58025$	& $-18.80740$ & 2 & 13.89 & 1.8 & 4 & similar color pair \\
 $59.34347$	& $-10.75281$ & 3 & 15.56 & 4.7 & 4 & similar color pair + yellow inner component \\
-$129.38797$	& $+57.80092$ & 2 & 15.32$^a$ & 1.6 & 4 & similar color pair \\
+$129.38797$	& $+57.80092$ & 2 & 15.32$^1$ & 1.6 & 4 & similar color pair \\
 $135.43942$	& $+85.24284$ & 2 & 15.53 & 1.8 & 4 & similar color pair \\
 
 $44.75756$	& $-26.37235$ & 2 & 15.57 & 1.0 & 3 &  similar color pair \\
@@ -187,14 +191,14 @@ $171.23370$	& $-23.08550$ & 2 & 18.94 & 1.9 & 3 & similar color pair \\
 $338.68750$	& $-14.82240$ & 2 & 15.88 & 2.2 & 3 & similar color pair \\
 $204.06690$	& $-14.46050$ & 2 & 17.72 & 2.8 & 3 & similar color pair + red inner component \\
 $172.94160$	& $-11.85056$ & 3 & 15.82 & 3.6 & 3 & similar color pair + faint red object \\
-$35.94391$	& $-10.77657$ & 3 & 15.58$^a$ & 1.0 & 3 &  similar color pair + red star \\
+$35.94391$	& $-10.77657$ & 3 & 15.58$^1$ & 1.0 & 3 &  similar color pair + red star \\
 $58.71128$	& $-8.31217$ & 3 & 14.98 & 4.1 & 3 & similar color pair + faint blue object \\
 $18.50594$	& $-5.71607$ & 2 & 16.21 & 1.4 & 3 & similar color pair \\
 $139.34830$	& $-5.70007$ & 2 & 18.80 & 2.5 & 3 & similar color pair \\
 $133.36990$	& $-3.42050$ & 3 & 18.71 & 4.6 & 3 &  extended emission between blue point sources \\
 $138.62720$	& $-2.62961$ & 2 & 16.01 & 2.4 & 3 & similar color pair \\
 $188.99400$	& $-2.58423$ & 2 & 17.79 & 3.0 & 3 & similar color pair \\
-$43.73594$	& $-0.42364$ & 2 & 15.08$^a$ & 2.0 & 3 & similar color pair \\
+$43.73594$	& $-0.42364$ & 2 & 15.08$^1$ & 2.0 & 3 & similar color pair \\
 $243.52252$	& $+3.88496$ & 3 & 14.96 & 2.9 & 3 &  similar color pair + red star \\
 $206.50921$	& $+3.92720$ & 3 & 16.10 & 2.6 & 3 & similar color pair + red star \\
 $75.59649$	& $+9.86002$ & 3 & 18.79 & 3.3 & 3 &  similar color pair near large galaxy \\
@@ -202,7 +206,7 @@ $240.08597$	& $+10.40845$ & 3 & 17.43 & 4.2 & 3 & similar color pair + yellow st
 $355.48060$	& $+13.48380$ & 2 & 18.82 & 3.2 & 3 & similar color pair \\
 $250.05196$	& $+19.66780$ & 3 & 15.17 & 2.6 & 3 & similar color pair + faint red object \\
 $141.82660$	& $+21.23261$ & 2 & 17.51 & 2.3 & 3 & similar color pair \\
-$291.71390$	& $+22.75368$ & 2 & 13.87$^a$ & 1.6 & 3 & similar color pair \\
+$291.71390$	& $+22.75368$ & 2 & 13.87$^1$ & 1.6 & 3 & similar color pair \\
 $257.75710$	& $+29.49749$ & 2 & 17.92 & 2.2 & 3 & similar color pair \\
 $257.07250$	& $+32.88643$ & 2 & 18.39 & 2.1 & 3 & similar color pair \\
 $235.63420$	& $+32.97501$ & 2 & 19.18 & 3.2 & 3 & similar color pair \\
@@ -211,17 +215,19 @@ $230.76689$	& $+35.17015$ & 3 & 16.01 & 3.3 & 3 & similar color pair + red objec
 $17.89103$	& $+37.64015$ & 3 & 15.90 & 2.5 & 3 & similar color pair + faint star \\
  $33.5500$ & $+46.30722$ & 2 & 16.15 & 2.1 & 3 & similar color pair with galaxy in between (Keck NIRC2 \\
   & & & & & & +AO imaging); not a lens (Keck ESI spectroscopy) \\
-$58.31658$	& $+52.21692$ & 2 & 14.63$^a$ & 0.8 & 3 & similar color pair \\
+$58.31658$	& $+52.21692$ & 2 & 14.63$^1$ & 0.8 & 3 & similar color pair \\
 $145.08424$	& $+52.62060$ & 2 & 15.58 & 0.8 & 3 & similar color pair \\
 $20.73332$	& $+78.64854$ & 2 & 18.43 & 2.0 & 3 & similar color pair \\
 \hline
 \end{tabular}
 \\ 
-{\footnotesize Here $\alpha$, $\delta$, comp., $i$, and sep. refer, in order, to the J2000 right ascension, declination, number of visible components, magnitude, and separation between components. We count any object within a radius similar to the separation of the lens candidate pair. The measured separation is that between the lens candidate pair or, in case of a quad, the maximum separation between components, in arcseconds. The magnitude is given in $i$-band for the brightest resolved component\footnotemark\footnotetext{we quote the \texttt{iMeanPSFMag} measurements from the catalogue at \url{http://archive.stsci.edu/panstarrs/search.php}. For close separation unresolved systems marked with $^a$ we quote the aperture magnitude \texttt{iMeanApMag}.}. As is customary in the lens search community, we use the following grading system: 0: unlikely to be a lens; 1: possibly a lens candidate (satisfies only some criteria to be a lens); 2: probably a lens candidate (satisfies most criteria to be a lens); 3: almost certainly a lens (there is almost no doubt that this is a lens). We list in this table the sum grade for all systems with sum grade 3 and above, based on three human graders, with the exception of one unpublished quad (Lemon et al., in prep).}
+{\footnotesize Here $\alpha$, $\delta$, comp., $i$, and sep. refer, in order, to the J2000 right ascension, declination, number of visible components, magnitude, and separation between components. We count any object within a radius similar to the separation of the lens candidate pair. The measured separation is that between the lens candidate pair or, in case of a quad, the maximum separation between components, in arcseconds. The magnitude is given in $i$-band for the brightest resolved component \footnote{ We quote the \texttt{iMeanPSFMag} measurements from the catalogue at \url{http://archive.stsci.edu/panstarrs/search.php}. For close separation unresolved systems marked with $^1$ we quote the aperture magnitude \texttt{iMeanApMag}.}. As is customary in the lens search community, we use the following grading system: 0: unlikely to be a lens; 1: possibly a lens candidate (satisfies only some criteria to be a lens); 2: probably a lens candidate (satisfies most criteria to be a lens); 3: almost certainly a lens (there is almost no doubt that this is a lens). We list in this table the sum grade for all systems with sum grade 3 and above, based on three human graders, with the exception of one unpublished quad (Lemon et al., in prep).}
 %\bigskip
 \label{tab:cand}
 \end{minipage}
 \end{table*}
+\normalsize
+
 
 \section{Reduction and morphological modeling of the 2M1134$-$2103 imaging data}
 \label{sec:imag} 
