@@ -269,26 +269,30 @@ In order to perform a gravitational lens modeling of 2M1134$-$2103 we need to es
 %\rotatebox{90}{
  \centering
  \begin{minipage}{\linewidth}
-  \caption{Relative astrometry and absolute photometry of 2M1134$-$2103}
-  \begin{tabular}{@{}llllllll@{}}
+  \caption{Relative astrometry and absolute photometry of 2M1134$-$2103
+\textcolor{red}{Anu: 1. I suggest rounding off the error-bars to give a
+precision of up to 2 digits after decimal or give 3 digits for the
+measured magnitudes (preferably the former because I doubt the small
+error-bars are realistic). 2. Astrometry must have been measured for a given filter. Is it identical in all filters really? If not, state the filter which it corresponds to. Also, give the RA, Dec for image A here such that if someone is interested then they can use the offsets to determine the RA, Dec for other components. }}
+  \begin{tabular}{@{}cllllccl@{}}
   \hline 
 Filter (lim. mag) & A & B & C & D & G & GX & Seeing [$\arcsec$] \\ 
  \hline
 all (x-axis) & $0.000\pm0.000$ & $-0.733\pm0.005$ & $1.944\pm0.006$ & $1.262\pm0.014$ & $0.74\pm0.04$ & $-2.50\pm0.05$ &  \\
 all (y-axis) & $0.000\pm0.000$ & $1.757\pm0.006$ & $-0.776\pm0.006$ & $1.350\pm0.020$ & $0.75\pm0.10$ & $-3.32\pm0.05$ &  \\
  \hline
-$g$ (24.2) & $17.08\pm0.005$ & $17.37\pm0.005$ & $17.26\pm0.005$ & $18.90\pm0.014$ & $-$ & $-$ & $\sim1.7$ \\
-$r$ (24.5) & $16.85\pm0.005$ & $17.06\pm0.005$ & $17.00\pm0.005$ & $18.67\pm0.005$ & $-$ & [$23.37\pm0.10$] & $\sim1.2$ \\
-$i$ (24.5) & $16.81\pm0.005$ & $16.88\pm0.005$ & $16.83\pm0.005$ & $18.46\pm0.005$ & $-$ & [$21.75\pm0.08$] & $\sim1.2$ \\
-$z$ (23.6) & $16.87\pm0.005$ & $16.90\pm0.005$ & $16.87\pm0.005$ & $18.49\pm0.006$ & $-$ & $-$ & $\sim1.1$ \\
-$y$ (22.6) & $16.79\pm0.04$ & $16.72\pm0.03$ & $16.70\pm0.03$ & $18.29\pm0.04$ & $-$ & $-$ & $\sim1.0$ \\
-$Y$ (22.2) & $16.08\pm0.008$ & $15.98\pm0.007$ & $16.02\pm0.007$ & $17.57\pm0.016$ & $-$ & $-$ & $\sim0.85$ \\
-$J$ (21.4) & $15.92\pm0.005$ & $15.81\pm0.005$ & $15.83\pm0.005$ & $17.35\pm0.012$ & [$19.05\pm0.12$] & $-$ & $\sim0.85$ \\
-$Ks$ (20.1) & $15.34\pm0.006$ & $15.13\pm0.006$ & $15.19\pm0.009$ & $16.81\pm0.027$ & [$17.33\pm0.09$] & $-$ & $\sim0.85$ \\
+$g$ (24.2) & $17.08\pm0.005$ & $17.37\pm0.005$ & $17.26\pm0.005$ & $18.90\pm0.014$ & $-$ & $-$ & $1.70$ \\
+$r$ (24.5) & $16.85\pm0.005$ & $17.06\pm0.005$ & $17.00\pm0.005$ & $18.67\pm0.005$ & $-$ & [$23.37\pm0.10$] & $1.20$ \\
+$i$ (24.5) & $16.81\pm0.005$ & $16.88\pm0.005$ & $16.83\pm0.005$ & $18.46\pm0.005$ & $-$ & [$21.75\pm0.08$] & $1.20$ \\
+$z$ (23.6) & $16.87\pm0.005$ & $16.90\pm0.005$ & $16.87\pm0.005$ & $18.49\pm0.006$ & $-$ & $-$ & $1.10$ \\
+$y$ (22.6) & $16.79\pm0.04$ & $16.72\pm0.03$ & $16.70\pm0.03$ & $18.29\pm0.04$ & $-$ & $-$ & $1.00$ \\
+$Y$ (22.2) & $16.08\pm0.008$ & $15.98\pm0.007$ & $16.02\pm0.007$ & $17.57\pm0.016$ & $-$ & $-$ & $0.85$ \\
+$J$ (21.4) & $15.92\pm0.005$ & $15.81\pm0.005$ & $15.83\pm0.005$ & $17.35\pm0.012$ & [$19.05\pm0.12$] & $-$ & $0.85$ \\
+$Ks$ (20.1) & $15.34\pm0.006$ & $15.13\pm0.006$ & $15.19\pm0.009$ & $16.81\pm0.027$ & [$17.33\pm0.09$] & $-$ & $0.85$ \\
 \hline
 \end{tabular}
 \\ 
-{\footnotesize We use the quasar image naming convention from L17. Relative astrometry, in arcseconds, is positive from E to W (x-axis) and from S to N (y-axis). Magnitudes are in the AB ($grizy$) and Vega ($YJKs$) systems, and are corrected for Galactic extinction following \citet{schlafly11}. The $1\sigma$ limiting magnitudes are computed in $2\arcsec$-radius blank sky apertures around the system. The errors on magnitudes are those from MCMC, with the minimum uncertainty boosted to 0.005 mag, and do not include zeropoint or PSF uncertainties. The magnitudes of G and GX (see Section \ref{sec:lens}) should be considered unreliable, as in order for the fit to converge, the effective radius was fixed to $<1$ pixel.}
+{\footnotesize Relative astrometry, in arcseconds, is positive from E to W (x-axis) and from S to N (y-axis). Magnitudes are in the AB ($grizy$) and Vega ($YJKs$) systems, and are corrected for Galactic extinction following \citet{schlafly11}. The $1\sigma$ limiting magnitudes are computed in $2\arcsec$-radius blank sky apertures around the system. The errors on magnitudes are those from MCMC, with the minimum uncertainty boosted to 0.005 mag, and do not include zeropoint or PSF uncertainties. The magnitudes of G and GX (see Section \ref{sec:lens}) should be considered unreliable, as in order for the fit to converge, the effective radius was fixed to $<1$ pixel.}
 %\bigskip
 \label{tab:data}
 \end{minipage}
