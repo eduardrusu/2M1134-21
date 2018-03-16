@@ -330,11 +330,12 @@ Spectrograph and Imager \citep[ESI;][]{ESI} on the night of 2017 Nov
 1$^{\prime\prime}$ and the cross-dispersed echellette mode of the
 spectrograph, which provides a constant dispersion of roughly
 11.5~km~sec$^{-1}$~pix$^{-1}$ over a wavelength range of approximately
-3900 to 11000~\AA.  Two slit position angles were used, one oriented at
-$+46.7^\circ$ (N through E) in order to go across lensed images B and
-C (henceforth the ``BC slit'') and one oriented at $-42.3^\circ$ to
-cover images A and D (the ``AD slit''). Here  we follow the nomenclature in L17. We obtained three 600~s exposures
-through the BC slit and four 600~s exposures through the AD slit.
+3900 to 11000~\AA. Here, we follow the nomenclature of L17. Two slit
+position angles were used, one oriented at $+46.7^\circ$ (N through E)
+in order to go across lensed images B and C (henceforth the ``BC slit'')
+and one oriented at $-42.3^\circ$ to cover images A and D (the ``AD
+slit'').  We obtained three 600~s exposures through the BC slit and four
+600~s exposures through the AD slit.
 
 We calibrated the data using a custom pipeline written in Python.  The
 pipeline does a flat-field correction, rectifies the two dimensional
@@ -351,7 +352,7 @@ the central trace.
 \begin{figure*}
 \includegraphics[width=0.8\textwidth]{figures/2M1134_2dspec.eps}
 \caption{Examples of the calibrated and sky-subtracted spectra obtained with
-Keck/ESI.  Data are from the AD slit (top) and the BC slit (bottom), with
+Keck/ESI of 2M1134$-$2103.  Data are from the AD slit (top) and the BC slit (bottom), with
 spectra showing a portion of the fifth of ten spectral orders recorded
 by the spectrograph.} 
 \label{fig:2dspec}
@@ -359,19 +360,23 @@ by the spectrograph.}
 
 We extracted one-dimensional spectra from the exposures on both slits
 using a second Python pipeline that extracts the spectra from each
-spectral order, applies a response correction based on observations of
-a spectrophotometric standard, in this case Feige~110, and finally
+spectral order, applies a response correction based on observations of a
+spectrophotometric standard, in this case Feige~110, and finally
 combines the data from each of the 10 spectral orders into one final
 spectrum.  For the AD slit, we only extracted one aperture that we
-identify with a blend of A, D, and G, while for the BC slit we
-extracted separate apertures that we identify with components B,
-A$+$D$+$G, and C.  Note that the AD slit may very well contain
-significant scattered light from components B and C.  The extracted
-spectra are shown in Fig.~\ref{fig:3spec} and all show clear broad
-emission lines that, furthermore, are all indicative of quasar at a
-redshift of $z_{\rm src} \sim 2.77$. Thus, the ESI spectra are fully
-consistent with the interpretation of 2M1134$-$2103 as a
-quad lensed quasar. An exact value of the source redshift is difficult to obtain due to the fact that the peaks of the lines used to estimate it are affected by absorption systems \citep[figure~\ref{fig:3spec}; also e.g.,][]{lee18}. The measured redshift is smaller than the $z\sim3.5$ estimate in L17, based on PS1 colors.
+identify with a blend of A, D, and G, while for the BC slit we extracted
+separate apertures that we identify with components B, A$+$D$+$G, and C.
+Note that the AD slit may very well contain significant scattered light
+from components B and C.  The extracted spectra are shown in
+Fig.~\ref{fig:3spec} and all show clear broad emission lines that,
+furthermore, are all indicative of quasar at a redshift of $z_{\rm src}
+\sim 2.77$. Thus, the ESI spectra are fully consistent with the
+interpretation of 2M1134$-$2103 as a quad lensed quasar. An exact value
+of the source redshift is difficult to obtain due to the fact that the
+peaks of the lines used for redshift determination are affected by
+absorption systems \citep[figure~\ref{fig:3spec}; also e.g.,][]{lee18}.
+The measured redshift is smaller than the $z\sim3.5$ estimate in L17,
+based on PS1 colors.
 
 In addition to the broad emission lines, all of the spectra show a
 number of absorption lines.  In the range 5000--7500\AA, these
@@ -386,6 +391,18 @@ much stronger indication of the lensing galaxy would be the detection
 of stellar lines, such as the Ca{\sc II} H and K lines, with widths
 consistent with velocity dispersions of $>$100~km s$^{-1}$, i.e.,
 consistent with a massive lensing galaxy.
+\textcolor{red}{Anu: 1. Sometimes lensed images are referred to as
+images and sometimes as components. If there's no good reason to use the
+two, can we stick to "images" everywhere?  2. If we were to believe that
+the absorber system might be associated with the lensing galaxy, the ca
+II, G-band etc. lines would be located upwards of 10000A. The ESI
+spectra shown here only shows until 8000A. So, we don't know if any such
+lines are there in the spectra. But how about the fact that the
+imaging data does show a detection from the lens in J and Ks bands and
+nothing bluewards of J? This would be consistent with a 4000A break
+happening just bluewards of J band justifying the faintness of the lens
+in the bluer bands for a lens at z$\sim1.5$. What do you think? Can we highlight this
+consistency ? }
 
 \begin{figure*}
 \includegraphics[width=\linewidth]{figures/2M1134_3panel_src.eps}
