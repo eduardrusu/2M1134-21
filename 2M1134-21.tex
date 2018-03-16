@@ -82,7 +82,7 @@ and George J. Nelson$^{2}$
 $^1$Subaru Telescope, National Astronomical Observatory of Japan, 650 N Aohoku Pl, Hilo, HI 96720\\ 
 $^2$U.S. Naval Observatory (USNO), 3450 Massachusetts Avenue NW, Washington, DC 20392, USA\\
 $^3$Department of Physics, University of California, Davis, CA 95616, USA\\ 
-$^{4}$ IPMU\\
+$^{4}$Kavli IPMU (WPI), UTIAS, The University of Tokyo, Kashiwa, Chiba 277-8583, Japan\\
 }
 
 % These dates will be filled out by the publisher
@@ -247,7 +247,8 @@ $355.48060$	& $+13.48380$ & 2 & 18.82 & 3.2 & 3 & similar color pair \\
 \normalsize
 
 
-\section{Reduction and modeling of the 2M1134$-$2103 imaging data}
+\section{2M1134$-$2103: Imaging data reduction and modeling}
+%\section{Reduction and modeling of the 2M1134$-$2103 imaging data}
 \label{sec:imag} 
 
 %% New para from Anu
@@ -318,7 +319,8 @@ $Ks$ (20.1) & $15.34\pm0.006$ & $15.13\pm0.006$ & $15.19\pm0.009$ & $16.81\pm0.0
 \end{minipage}
 \end{table*}
 
-\section{Spectroscopy with the Keck Telescope}
+\section{2M1134$-$2103: Keck Spectroscopy}
+%\section{Spectroscopy with the Keck Telescope}
 \label{sec:spec} 
 
 The 2M1134$-$2103 lens system was observed with the Echellette
@@ -390,7 +392,7 @@ consistent with a massive lensing galaxy.
 \label{fig:3spec}
 \end{figure*}
 
-\section{Gravitational lens mass modeling and the source of shear} 
+\section{2M1134$-$2103: Gravitational lens modeling} % and the source of shear} 
 \label{sec:lens} 
 
 We perform gravitational lens mass modeling of 2M1134$-$2103 with \texttt{glafic} \citep{oguri10a}, using the observed relative positions of the quasar images and the lensing galaxy as constraints. We do not impose constraints based on the flux ratios, as these might be affected by microlensing, extinction, and intrinsic variability \citep[e.g.,][]{yonehara08}. However, we analyze the observed flux ratios under the assumptions that they are dominated by extinction, in Section \ref{sec:redshift}. 
@@ -430,7 +432,7 @@ Flux ratios of quasar images have been used in the past to study the extinction 
 \chi^2=\sum_{j=1}^{N_\lambda}\sum_{i=1}^{N_\mathrm{imag}}{\frac{\left[m^r_i(\lambda_j)-m^b_i(\lambda_j) - 2.5\log M_i - E_iR\left(\frac{\lambda_j}{1+z_l}\right)      \right]^2}{\sigma^{b,2}_{ij}+\sigma^{r,2}_{ij}}}
 \end{equation}
 
-\noindent where $j$ is the filter index, superscripts $b$ and $r$ refer to the blue an red image in each pair, respectively, and $\sigma_{ij}$ is the magnitude measurement uncertainty. We use the central wavelength of each filter, and the \citet{cardelli89} extinction function implemented in \texttt{extinction}\footnote{\url{http://extinction.readthedocs.io/en/latest/}}. We perform the minimization using the Nelder-Mead \citep{nelder65} method implemented in \texttt{Scipy} \citep{oliphant07}, starting from random positions in the parameter space and further exploring around the solution with \texttt{emcee} \citep{foreman13}, to ensure that we have found the global solution. 
+\noindent where $j$ is the filter index, superscripts $b$ and $r$ refer to the blue and red images in each pair, respectively, and $\sigma_{ij}$ is the magnitude measurement uncertainty. We use the central wavelength of each filter, and the \citet{cardelli89} extinction function implemented in the code \texttt{extinction}\footnote{\url{http://extinction.readthedocs.io/en/latest/}}. We perform the minimization using the Nelder-Mead \citep{nelder65} method implemented in \texttt{Scipy} \citep{oliphant07}, starting from random positions in the parameter space and further exploring around the solution with \texttt{emcee} \citep{foreman13}, to ensure that we have found the global solution. 
 
 \begin{figure}
 	\includegraphics[width=\columnwidth]{figures/fluxratioinversecomplete.eps}
@@ -438,7 +440,7 @@ Flux ratios of quasar images have been used in the past to study the extinction 
     \label{fig:fluxratio}
 \end{figure}
 
-We find the best-fit solution ($\chi^2/dof=213.4/37$) with $z_l\sim0.45$, $R\sim2.5$ slightly smaller than the Galactic extinction curve curve with R$_V=3.1$, small E$_i\lesssim0.1$ consistent with the results in \citet{falco99}, and flux ratios B/A $=1.28$, C/A $=1.20$, D/A $=0.30$. These parameter values are robust if we remove from the fit all image pairs containing D (new fit $\chi^2/dof=145.8/17$), in case our decomposition of G and D is problematic due to the low image resolution. They are also robust to the choice of the extinction function. Except for B/C, which matches the prediction of the mass models, the flux ratios are smaller than predicted. The quality of the fits is statistically rather poor, although such large $\chi^2$ values are found by e.g., \citet{falco99} in other lensing systems as well. In our analysis, we have ignored any contribution from microlensing and quasar intrinsic variability, which can also affect flux ratios chromatically \citep[e.g.,][]{yonehara08}.
+We find the best-fit solution ($\chi^2/dof=213.4/37$) with $z_l\sim0.45$, $R\sim2.5$ slightly smaller than the Galactic extinction curve with $R_V=3.1$, small $E_i\lesssim0.1$ consistent with the results in \citet{falco99}, and flux ratios B/A $=1.28$, C/A $=1.20$, D/A $=0.30$. These parameter values are robust if we remove from the fit all image pairs containing D (new fit $\chi^2/dof=145.8/17$), in case our decomposition of G and D is problematic due to the low image resolution. They are also robust to the choice of the extinction function. Except for B/C, which matches the prediction of the mass models, the flux ratios are smaller than predicted. The quality of the fits is statistically rather poor, although such large $\chi^2$ values are found by e.g., \citet{falco99} in other lensing systems as well. In our analysis, we have ignored any contribution from microlensing and quasar intrinsic variability, which can also affect flux ratios chromatically \citep[e.g.,][]{yonehara08}.
 
 We can look for signs of microlensing by plotting the quasar image spectral ratios. While the overall shape of these ratios is sensitive to observational effects such as sub-optimal slit placement and differential refraction, these (as well as differential extinction) should affect both continua and emission lines equally. On the other hand, microlensing is dependent on the size of the source, such that the continuum emission, which originates from a more compact region than the broad emission lines, should be preferentially microlensed. Fig. \ref{fig:specratio} clearly shows that, when dividing the fluxes of B and C to those of A$_\mathrm{BC}$ (i.e. the A+D+G signal, dominated by A, and extracted from the BC slit) and A$_\mathrm{AD}$, there is a large jump in the flux ratios at the locations of the SiV/OIV] ($\sim 5270$\AA) and CIV ($\sim 5800$\AA) broad line regions, compared to the surrounding continuum. On the other hand, B/C is relatively flat over the entire plotted range, which means that microlensing affects image A+D (the saddle points of the time arrival surface) but not B and C. A direct comparison of the photometric flux ratios in Fig. \ref{fig:fluxratio} with the spectroscopic ratios in Fig. \ref{fig:specratio} is not possible due to the fact that the spectra are affected by slit losses. Indeed, this can be seen from the monotonic variation in A$_\mathrm{AD}$/A$_\mathrm{BC}$, which we attribute to the fact that ESI does not use an atmospheric dispersion corrector, thus resulting in flux losses from differential refraction, particularly in relation to the orthogonally placed AD and BC slits. Also, the datasets are not concurrent, and are therefore prone to time-varying microlensing and intrinsic variability effects.
 
@@ -446,21 +448,20 @@ As discussed above, microlensing in particular may affect the inferred lens reds
 
 \begin{figure}
 	\includegraphics[width=\columnwidth]{figures/specratio.eps}
-    \caption{Measured spectral flux ratios in the region 4830 \AA - 9030 \AA, where the measurements are robust. The colors correspond to those in Fig. \ref{fig:fluxratio}. The narrow spikes correspond to the intrinsic or atmospheric absorption lines in the original spectra.}
+    \caption{Measured spectral flux ratios in the region 4830 \AA - 9030 \AA, where the measurements are robust. The colors correspond to those in Fig. \ref{fig:fluxratio}. The spikes correspond to the intrinsic or atmospheric absorption lines in the original spectra.\textcolor{red}{Anu: you say that the diff. colors here correspond to the ones shown in fig. 5 but you seemed to have used diff. ratios here e.g. cyan here is B/A and D/B in fig. 5 ? }}
     \label{fig:specratio}
 \end{figure}
 
  
-\section{Conclusions and Future Works}
+\section{Conclusions and Future Work}
 \label{sec:conc} 
-We have begun a search for gravitationally lensed quasars in PS1, based on visual examination of cutouts around the \citet{secrest15} AGN source catalogue. We present our list of 54 promising candidates in Table~\ref{tab:cand}. Our intent is that by publishing our candidates, we will expedite the gathering of follow-up observations by the interested community. We expect that the main source of contaminants are quasar + star pairs and quasar pairs, the latter of which also represent an active area of research. As part of our search, we have independently discovered five quads, including 2M1134$-$2103. We present for the first time spectroscopy of this system, confirming it as a lensed quasar with source redshift $z\sim2.77$. We identify absorption systems at $z\sim1.5$, in all three resolved quasar images, but we find these to be too narrow to attribute to the lensing galaxy. The image flux ratios show a monotonic dependence on wavelength, which we use to obtain a rough estimate of the lens redshift, under the assumption that the dependence is caused by extinction. The spectral flux ratios show evidence of microlensing in image A+D. 
+We have carried out a systematic search for gravitationally lensed quasars in PS1, based on visual examination of cutouts around the AGN source catalogue of \citet{secrest15}. We present our sample of 54 promising candidates in Table~\ref{tab:cand} in order to facilitate any follow-up observations by the interested community. We expect that the main source of contaminants are quasar + star pairs and quasar pairs where the study of latter is an active area of research. As part of our search, we have independently discovered five known quads, including 2M1134$-$2103. We present, for the first time, spectroscopy of this system, confirming it as a lensed quasar with source redshift $z\sim2.77$. We identify absorption systems at $z\sim1.5$, in three of the resolved quasar images, but we find these to be too narrow to attribute to the lensing galaxy. The image flux ratios show a monotonic dependence on wavelength, which we use to obtain a rough estimate of the lens redshift, under the assumption that the dependence is caused by extinction. The spectral flux ratios show evidence of microlensing in the combined emission from images A and D. 
 
-Our mass modeling confirms that 2M1134$-$2103 is affected by large shear, for which we identify two potential sources: a group of galaxies at $z\sim0.7$, $30\arcsec$ from the lens, and another faint companion $\sim4\arcsec$ away. Future multi-object spectroscopy is required to determine whether these are part of a larger cluster, or physically associated with the lens. The large image separation, brightness and estimated time delays ranging from several days to several months, depending on the lens redshift, make this a valuable system to use for cosmography \citep[e.g.,][]{bonvin17}, provided that the environment can be characterized with future, deep imaging and spectroscopy \citep[e.g.,][]{sluse17,rusu17,wilson16}. High resolution \textit{Hubble Space Telescope} or adaptive optics imaging is necessary to constrain the morphology of the lensing galaxy, and to further constrain the mass models using the expected extended Einstein ring \citep[e.g.,][]{chen16,wong17}. 
+Our mass modeling confirms that 2M1134$-$2103 is affected by large shear, for which we identify two potential sources: a group of galaxies at $z\sim0.7$, $30\arcsec$ from the lens, and another faint companion $\sim4\arcsec$ away. Future multi-object spectroscopy is required to determine whether these are part of a larger cluster, or physically associated with the lens. The large image separation, brightness and estimated time delays ranging from several days to several months, depending on the lens redshift, make this a valuable system to use for cosmography \citep[e.g.,][]{bonvin17}, provided that the environment can be characterized with future, deep imaging and spectroscopy \citep[e.g.,][]{sluse17,rusu17,wilson16}. High resolution \textit{Hubble Space Telescope} or adaptive optics imaging is necessary to constrain the morphology of the lensing galaxy, and to further constrain the mass models using the expected extended emission from the underlying host galaxy \citep[e.g.,][]{chen16,wong17}. 
 
 \section*{Acknowledgements}
 
-The authors wish to thank Paul L. Schechter for his ``matchmaking'' which has made this paper possible, and Chih-Fan Chen for granting access to his iterative PSF reconstruction code.
-This research made use of \texttt{Astropy}, a community-developed core Python package for Astronomy \citep{astropy13}. Plots were produced with \texttt{Matplotlib} \citep{hunter07}.
+The authors wish to thank Paul L. Schechter for his ``matchmaking'' which has made this paper possible, and Chih-Fan Chen for granting access to his iterative PSF reconstruction code. This research made use of \texttt{Astropy}, a community-developed core Python package for Astronomy \citep{astropy13}. Plots were produced with \texttt{Matplotlib} \citep{hunter07}. This work was supported by World Premier Interna-tional Research Center Initiative (WPI Initiative), MEXT, Japan.
 
 The Pan-STARRS1 Surveys (PS1) and the PS1 public science archive have been made possible through contributions by the Institute for Astronomy, the University of Hawaii, the Pan-STARRS Project Office, the Max-Planck Society and its participating institutes, the Max Planck Institute for Astronomy, Heidelberg and the Max Planck Institute for Extraterrestrial Physics, Garching, The Johns Hopkins University, Durham University, the University of Edinburgh, the Queen's University Belfast, the Harvard-Smithsonian Center for Astrophysics, the Las Cumbres Observatory Global Telescope Network Incorporated, the National Central University of Taiwan, the Space Telescope Science Institute, the National Aeronautics and Space Administration under Grant No. NNX08AR22G issued through the Planetary Science Division of the NASA Science Mission Directorate, the National Science Foundation Grant No. AST-1238877, the University of Maryland, Eotvos Lorand University (ELTE), the Los Alamos National Laboratory, and the Gordon and Betty Moore Foundation.
 
