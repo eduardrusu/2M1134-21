@@ -265,12 +265,20 @@ independently of L17.
 %% Old para along with Anu's comment
 % The relative astrometry of the four quasar images of 2M1134$-$2103 measured from VLT-ATLAS \citep{shanks15} data is reported in L17. As the VLT-ATLAS is not publicly accessible, we instead make use of PS1 archival data. While the VLT-ATLAS data have better seeing ($0.72\arcsec$), the PS1 data are deeper. The processing of the archival data \citep{flewelling16} is described in \citep{magnier16a}, and includes removal of the instrumental signature, image coaddition, as well as photometric and astrometric calibration \citep{magnier16b}. 2M1134$-$2103 is clearly seen in Fig. 1 of L17 \textcolor{red}{Anu: It makes sense to show the figure here rather than referring to a different paper for such a simple reason.} to consist of four blue point sources. Fig. 2 of L17 shows that the lensing galaxy in 2M1134$-$2103 can be convincingly identified in the near-infrared imaging data from the VISTA Hemisphere Survey \citep[hereafter VHS;][]{mcmahon13}. The VHS catalogue also deblends the system into all four quasar images, whereas the PS1 catalogue only deblends the three brightest ones. Here, we model the PS1 $grizy$ and VHS $YJKs$ images independently of L17.
 
+
 \begin{figure}
 	\includegraphics[width=\columnwidth]{figures/color.eps}
-    \caption{\textit{Upper left:} Logarithmic scale $10\arcsec\times10\arcsec$ color composite ($YJKs$) from the VHS data, following the naming convention from L17.  \textit{Lower left:} Color composite showing the \texttt{hostlens} residuals after subtracting only the four quasar images. The lensing galaxy is marked. See also Fig. 1 in L17, showing only the $Ks$-band fit. \textit{Right:} Color composite ($riz$) of the PS1 data, shown in custom
-range logarithmic scale to enhance faint objects. N is up and E is to
-the left, and the image size is $60\arcsec\times60\arcsec$.
-2M1134$-$2103 is located at the center.}
+	\caption{\textit{Upper left:} 
+Color composite (VHS-$YJKs$) of 2M1134$-$2103 showing the four lensed
+quasar images (A, B, C and D). Image is $10\arcsec$ on the side. 
+\textit{Lower left:} The same color composite, after subtracting the four quasar
+images with \texttt{hostlens}, shows the presence of a lensing galaxy G. 
+\textit{Right:} Color composite
+($riz$) using PS1 data shows the immediate environment of the lens
+system, which is located at the center. Image is $60\arcsec$ on the side.
+All images are oriented such that North is up and East is to the left.
+}
+   %\caption{\textit{Upper left:} Logarithmic scale $10\arcsec\times10\arcsec$ color composite ($YJKs$) from the VHS data, following the naming convention from L17.  \textit{Lower left:} Color composite showing the \texttt{hostlens} residuals after subtracting only the four quasar images. The lensing galaxy is marked. See also Fig. 1 in L17, showing only the $Ks$-band fit. \textit{Right:} Color composite ($riz$) of the PS1 data, shown in custom range logarithmic scale to enhance faint objects. N is up and E is to the left, and the image size is $60\arcsec\times60\arcsec$. 2M1134$-$2103 is located at the center.}
     \label{fig:color}
 \end{figure}
 
@@ -426,7 +434,7 @@ Flux ratios of quasar images have been used in the past to study the extinction 
 
 \begin{figure}
 	\includegraphics[width=\columnwidth]{figures/fluxratioinversecomplete.eps}
-    \caption{Measured and inferred flux ratios of the four quasar images. Solid lines connect observed flux ratios in all available filters, and dashed lines of corresponding colors mark the flux ratios predicted by the SIS$+\gamma$ lens mass model.}
+    \caption{Measured and model-predicted flux ratios of the four quasar images. Solid lines connect observed flux ratios in all available filters, and dashed lines of corresponding colors mark the flux ratios predicted by the SIS$+\gamma$ lens mass model.}
     \label{fig:fluxratio}
 \end{figure}
 
