@@ -154,7 +154,7 @@ As we did for PSOJ0147, we start our search with the AGN candidates catalog of \
 We downloaded postage stamp color JPEG images of the candidates using the PS1 cutout service\footnote{\url{http://hla.stsci.edu/fitscutcgi_interface.html}}, which were then inspected visually by three of the authors (CTB, ES and GJN). Pairs with separation $\lesssim$ a few arcsec between components (consistent with strong lensing by galaxies) and similar colors, triplets with a redder inner component, as well as quads with configurations consistent with canonical lensing configurations were kept. Finally, the other three authors (CER, AM and GCFC) graded the remaining sample of 448 candidates judging again by visual appearance, the presence of extended emission or of nearby stars of similar colors (indicating likely stellar contaminants). As is customary in the lens search community, we use the following grading system: 0: unlikely to be a lens; 1: possibly a lens candidate (satisfies only some criteria to be a lens); 2: probably a lens candidate (satisfies most criteria to be a lens); 3: almost certainly a lens (there is almost no doubt that this is a lens).
 To check for possible emission from the lensing galaxy between bright point sources, we fitted and subtracted the point sources in each post-stamp image (typically in $i$-band, unless the seeing was better in other bands) using \texttt{hostlens} \citep{rusu16}. \texttt{Hostlens} models an arbitrary number of point-like and extended sources using a common point-spread function (PSF), fitted to the data as a sum of two concentric Moffat \citep{moffat69} profiles. Excluding outstanding red star interlopers, we found such emissions in 10 candidates, although the data are of insufficient quality to resolve them.\footnote{For example, in the known lens SDSS~J1206+4332 the lensing galaxy appears well-fitted with a point source in the PS1 data.} 
 
-We cross-matched the coordinates of our candidates with the list of known sources from the SIMBAD Astronomical Database \footnote{\url{http://simbad.u-strasbg.fr/simbad/sim-fcoo}}, a compilation of $\sim190$ known lensed quasars (C. A. Lemon, private communications), and proprietary follow-up data from the SDSS Quasar Lens Search \citep[SQLS;][]{oguri06,more16} and the STRong lensing Insights into the Dark Energy Survey \citep[STRIDES; e.g.,][]{treu18}. 
+We cross-matched the coordinates of our candidates with the list of known sources from the SIMBAD Astronomical Database \footnote{\url{http://simbad.u-strasbg.fr/simbad/sim-fcoo}}, the NASA/IPAC Extragalactic Database\footnote{\url{http://ned.ipac.caltech.edu/?q=nearposn}}, a compilation of $\sim190$ known lensed quasars (C. A. Lemon, private communications), and proprietary follow-up data from the SDSS Quasar Lens Search \citep[SQLS;][]{oguri06,more16} and the STRong lensing Insights into the Dark Energy Survey \citep[STRIDES; e.g.,][]{treu18}. 
 
 We discover a total of 5 known quads: PSOJ0147, 2M1134-2103, HE~0435-1223,  \citep{wisotzki02}, SDSS~J1433+6007 \citep{agnello18a} and another one in Lemon et al. in prep (private communications), as well as one known double, SDSS~J1206+4332 \citep{oguri05}. We note that other known quads with bright lenses, such as 2M1310-1714 (L18), are not included in our sample because the lens light contaminates the infrared colors that the \citet{secrest15} AGN catalog is based on. \citet{secrest15} note that the chance of misclassifying stars in the AGN catalogue is $\leq 0.041\%$, so we expect that the main contaminants to our list of candidates, after visual examination, will be quasar + star pairs as well as quasar pairs, as either physically associated binary quasars or projected chance alignments. We give positive grades to quasar pairs without signs of additional emission for two reasons: first, the lensing galaxy may be faint, at high redshift, or difficult to separate from the residuals of the \texttt{hostlens} PSF subtraction. Indeed, this is the case in the PS1 data of 2M1134$-$2103 (Section \ref{sec:imag}). Second, because rather than focusing on producing the purest lensed quasar sample, we prefer to include in our sample binary quasars and quasar pairs, which may be of interest to the AGN community. 
 
@@ -172,46 +172,6 @@ We present our sample of 319 gravitationally lensed quasar and quasar pair candi
   \hline 
 Name [PS1~J...] & $\alpha$ & $\delta$ & \#Comp & $i$ & Sep. [\arcsec] & Rank & Notes \\ 
  \hline
- 
-011133$+$373824 & $17.89103$	& $+37.64015$ & 3 & 15.90 & 2.5 & C & similar color pair + faint star \\
-011401$-$054257 & $18.50594$	& $-5.71607$ & 2 & 16.21 & 1.4 & C & similar color pair \\
-012634$-$291540 & $21.64250$	& $-29.26130$ & 3 & 14.93$^1$ & 1.5 & C & similar color pair + faint red object \\
-021412$+$461825 &  $33.55000$ & $+46.30722$ & 2 & 16.15 & 2.1 & C & similar color pair with galaxy in between (Keck NIRC2 \\
-  & & & & & & & +AO imaging); not a lens (Keck ESI spectroscopy NIRC2 run ID from Tommaso for R0214: U049) \\
-022346$-$104635 & $35.94391$	& $-10.77657$ & 3 & 15.58$^1$ & 1.0 & C &  similar color pair + red star \\
-025456$-$002525 & $43.73594$	& $-0.42364$ & 2 & 15.08$^1$ & 2.0 & C & similar color pair; SDSS star DR14\\
-025901$-$262220 & $44.75756$	& $-26.37235$ & 2 & 15.57 & 1.0 & C &  similar color pair \\
-035315$+$521300 & $58.31658$	& $+52.21692$ & 2 & 14.63$^1$ & 0.8 & C & similar color pair \\
-035450$-$081843 & $58.71128$	& $-8.31217$ & 3 & 14.98 & 4.1 & C & similar color pair + faint blue object \\
-035722$-$104510 & $59.34347$	& $-10.75281$ & 3 & 15.56 & 4.7 & C & similar color pair + yellow inner component \\
-040711$-$022338 & $61.79856$	& $-2.39407$ & 5 & 16.28 & 7.2 & B &  bright blue object surrounded by four red objects \footnote{PS1 imaging suggests a quasar lensing a high-z galaxy, but modeling the observed configuration with \texttt{glafic} results in a large $\chi^2$ value.}\\
-043814$-$121714 & $69.56160$ & $-12.28748$ & 5 & 17.33$^1$ & 2.6 & A & four objects surrounding inner component;  \\
-   & & & & & & & known quad HE 0435-1223 \citep{wisotzki02} \\
-050223$+$095136 & $75.59649$	& $+9.86002$ & 3 & 18.79 & 3.3 & C &  similar color pair near large galaxy \\
-050707$-$200854 & $76.77962$	& $-20.14838$ & 3 & 16.05 & 2.1 & C & similar color pair + faint red object \\
-053019$-$184826 & $82.58025$	& $-18.80740$ & 2 & 13.89 & 1.8 & C & similar color pair \\
-054131$-$240740 & $85.37927$	& $-24.12785$ & 3 & 15.37 & 6.1 & B & similar color pair + red inner component \\
-054630$-$255209 & $86.62695$	& $-25.86920$ & 3 & 16.33 & 2.9 & C & similar color pair + faint red object \\
-083733$+$574803 & $129.38797$	& $+57.80092$ & 2 & 15.32$^1$ & 1.6 & C & similar color pair \\
-085328$-$032513 & $133.36990$	& $-3.42050$ & 3 & 18.71 & 4.6 & C &  extended emission between blue point sources \\
-090145$+$851434 & $135.43942$	& $+85.24284$ & 2 & 15.53 & 1.8 & C & similar color pair \\
-091430$-$023746 & $138.62720$	& $-2.62961$ & 2 & 16.01 & 2.4 & C & similar color pair \\
-094020$+$523714 & $145.08424$	& $+52.62060$ & 2 & 15.58 & 0.8 & C & similar color pair \\
-102356$+$705337 & $155.98431$	& $+70.89381$ & 3 & 16.41 & 2.2 & B & similar color pair + red inner component; \\
-& & & & & & & not a lens (Keck ESI spectroscopy) \\
-113145$-$115102 & $172.94160$	& $-11.85056$ & 3 & 15.82 & 3.6 & C & similar color pair + faint red object \\
-113525$-$250551 & $173.85610$	& $-25.09777$ & 3 & 12.79 & 5.4 & B & similar color pair + red inner component \\
-115537$-$232128 & $178.90809$	& $-23.35789$ & 3 & 17.45 & 2.3 & C & similar color pair + yellow star \\
-133616$-$142737 & $204.06690$	& $-14.46050$ & 2 & 17.72 & 2.8 & C & similar color pair + red inner component \\
-134602$+$035537 & $206.50921$	& $+3.92720$ & 3 & 16.10 & 2.6 & C & similar color pair + red star \\
-151752$+$135619 & $229.46772$	& $+13.93869$ & 2 & 15.73$^1$ & 1.0 & B & similar color pair SDSS star\\
-152304$+$351012 & $230.76689$	& $+35.17015$ & 3 & 16.01 & 3.3 & C & similar color pair + red object \\
-154232$+$325830 & $235.63420$	& $+32.97501$ & 2 & 19.18 & 3.2 & C & similar color pair \\
-160020$+$102430 & $240.08597$	& $+10.40845$ & 3 & 17.43 & 4.2 & C & similar color pair + yellow star \\
-16140$5+$035305 & $243.52252$	& $+3.88496$ & 3 & 14.96 & 2.9 & C &  similar color pair + red star \\
-164012$+$194004 & $250.05196$	& $+19.66780$ & 3 & 15.17 & 2.6 & C & similar color pair + faint red object \\
-180257$+$244144 & $270.73760$	& $+24.69567$ & 3 & 18.50 & 4.3 & B & similar color pair + extended yellow component \\
-192651$+$224513 & $291.71390$	& $+22.75368$ & 2 & 13.87$^1$ & 1.6 & C & similar color pair \\
 223445$-$144920 & $338.68750$	& $-14.82240$ & 2 & 15.88 & 2.2 & C & similar color pair \\
 \hline
 \end{tabular}
@@ -440,7 +400,7 @@ Flux ratios of quasar images have been used in the past to study the extinction 
     \label{fig:fluxratio}
 \end{figure}
 
-We find the best-fit solution ($\chi^2/\mathrm{d.o.f.}=213.4/13$) with $z_l\sim0.45$, $R\sim2.5$ slightly smaller than the Galactic extinction curve with $R_V=3.1$, small $E_i\lesssim0.1$ consistent with the results in \citet{falco99}, and flux ratios B/A $=1.28$, C/A $=1.20$, D/A $=0.30$. These parameter values are robust if we remove from the fit all image pairs containing D (new fit $\chi^2/\mathrm{d.o.f.}=145.8/9$), in case our decomposition of G and D is problematic due to the low image resolution. They are also robust to the choice of the extinction function. Except for B/C, which matches the prediction of the mass models, the flux ratios are smaller than predicted. The quality of the fits is statistically poor, although such large $\chi^2$ values are found by e.g., \citet{falco99} in other lensing systems as well. In our analysis, we have ignored any contribution from microlensing and quasar intrinsic variability, which can also affect flux ratios chromatically \citep[e.g.,][]{yonehara08}.
+We find the best-fit solution ($\chi^2/\mathrm{d.o.f.}=213.4/16$) with $z_l\sim0.45$, $R\sim2.5$ slightly smaller than the Galactic extinction curve with $R_V=3.1$, small $E_i\lesssim0.1$ consistent with the results in \citet{falco99}, and flux ratios B/A $=1.28$, C/A $=1.20$, D/A $=0.30$. These parameter values are robust if we remove from the fit all image pairs containing D (new fit $\chi^2/\mathrm{d.o.f.}=145.8/10$), in case our decomposition of G and D is problematic due to the low image resolution. They are also robust to the choice of the extinction function. Except for B/C, which matches the prediction of the mass models, the flux ratios are smaller than predicted. The quality of the fits is statistically poor, although such large $\chi^2$ values are found by e.g., \citet{falco99} in other lensing systems as well. In our analysis, we have ignored any contribution from microlensing and quasar intrinsic variability, which can also affect flux ratios chromatically \citep[e.g.,][]{yonehara08}.
 
 We can look for signs of microlensing by plotting the quasar image spectral ratios. While the overall shape of these ratios is sensitive to observational effects such as sub-optimal slit placement and differential refraction, these (as well as differential extinction) should affect both continua and emission lines equally. On the other hand, microlensing is dependent on the size of the source, such that the continuum emission, which originates from a more compact region than the broad emission lines, should be preferentially microlensed. Fig. \ref{fig:specratio} clearly shows that, when dividing the fluxes of B and C to those of A$_\mathrm{BC}$ (i.e. the A+D+G signal, dominated by A, and extracted from the BC slit) and of A$_\mathrm{AD}$, there is a large jump in the flux ratios at the locations of the SiV/OIV] ($\sim 5270$\AA) and CIV ($\sim 5800$\AA) broad line regions, compared to the surrounding continuum. On the other hand, B/C is relatively flat over the entire plotted range, which means that microlensing affects image A+D (the saddle points of the time arrival surface) but not B and C. A direct comparison of the photometric flux ratios in Fig. \ref{fig:fluxratio} with the spectroscopic ratios in Fig. \ref{fig:specratio} is not possible due to the fact that the spectra are affected by slit losses. Indeed, this can be seen from the monotonic variation in A$_\mathrm{AD}$/A$_\mathrm{BC}$, which we attribute to the fact that ESI does not use an atmospheric dispersion corrector, thus resulting in flux losses from differential refraction, particularly between the orthogonally placed AD and BC slits. Also, the datasets are not concurrent, and are therefore prone to time-varying microlensing and intrinsic variability effects.
 
