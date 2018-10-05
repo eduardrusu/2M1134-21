@@ -160,53 +160,7 @@ We discover a total of 5 known quads: PSOJ0147, 2M1134-2103, HE~0435-1223,  \cit
 
 We present our sample of 319 gravitationally lensed quasar and quasar pair candidates that survived visual examination in Table~\ref{tab:cand}, together with our comments and notes on previously known systems. At the bottom of the table we report another 37 candidates graded in the same way, but selected from PS1+\citet{secrest15} using a more heterogeneous set of automatic criteria compared to the ones reported here. We do not claim this secondary sample to be complete. In the following sections, we focus on modeling imaging and spectroscopic data of 2M1134$-$2103.
 
-
-\begin{table*}
-  \scriptsize
-  %\footnotesize
-  %\tiny
-%\rotatebox{90}{
- \centering
- \begin{minipage}{\linewidth}
-   \caption{Sample of gravitationally lensed quasar candidates identified systematically from PS1}
-  \begin{tabular}{@{}lrrclccl@{}}
-  \hline 
-Name [PS1~J...] & $\alpha$ & $\delta$ & \#Comp & $i$ & Sep. [\arcsec] & Rank & Notes \\ 
- \hline
-223445$-$144920 & $338.68750$	& $-14.82240$ & 2 & 15.88 & 2.2 & C & similar color pair \\
-\hline
-\end{tabular}
-\\ 
-%\bigskip
-\label{tab:cand}
-\end{minipage}
-\end{table*}
-\normalsize
-
-\begin{table*}
-  \scriptsize
-  %\footnotesize
-  %\tiny
-%\rotatebox{90}{
- \centering
- \begin{minipage}{\linewidth}
- \contcaption{}
-  \begin{tabular}{@{}lrrclccl@{}}
-  \hline 
-Name [PS1~J...] & $\alpha$ & $\delta$ & \#Comp & $i$ & Sep. [\arcsec] & Rank & Notes \\ 
- \hline
-223445$-$144920 & $338.68750$	& $-14.82240$ & 2 & 15.88 & 2.2 & C & similar color pair \\
-\hline
-\end{tabular}
-\\ 
-{\footnotesize Here $\alpha$ and $\delta$ are the International Celestial Reference System (ICRS) right ascension and declination of the candidates. In ``\#Comp'', which refers to the number of components, we count any object within a radius similar to the separation between the main point sources used to identify the candidate systems, such as possible line of sight contaminants. The measured separation (``Sep.'', in arcseconds) is that between the lens candidate point sources or, in case of a quad, the maximum separation between any of the point sources. The magnitude is given in $i$-band in the AB system for the brightest resolved component. We quote the \texttt{iMeanPSFMag} measurements from the catalogue at \url{http://archive.stsci.edu/panstarrs/search.php}; for close separation unresolved systems marked with $^1$ we quote the aperture magnitude \texttt{iMeanApMag}. We list in this table alphabetic ranking for all systems with an average grade of 1 and above, based on three human graders, as detailed in Section  \ref{sec:search}. We follow the following convention for the alphabetic ranking: A: average grade > 2.5; B: average grade > 1.5; C: average grade $\geq 1$.}
-%\bigskip
-\label{tab:cand}
-\end{minipage}
-\end{table*}
-\normalsize
-
-
+\input{tab1}
 
 \section{2M1134$-$2103: Imaging data reduction and modeling}
 %\section{Reduction and modeling of the 2M1134$-$2103 imaging data}
@@ -481,17 +435,29 @@ The authors recognize and acknowledge the very significant cultural role and rev
 \bibitem[\protect\citeauthoryear{Chambers et al.}{2016}]{chambers16} Chambers K.~C., et al., 2016, arXiv, arXiv:1612.05560 
 \bibitem[\protect\citeauthoryear{Chen et al.}{2016}]{chen16} Chen G.~C.-F., et al., 2016, MNRAS, 462, 3457
 \bibitem[\protect\citeauthoryear{Claeskens \& Surdej}{2002}]{claeskens02} Claeskens J.-F., Surdej J., 2002, A\&ARv, 10, 263 
+\bibitem[\protect\citeauthoryear{Colless et al.}{2001}]{colless01} Colless M., et al., 2001, MNRAS, 328, 1039 
+\bibitem[\protect\citeauthoryear{Croom et al.}{2001}]{croom01} Croom S.~M., Smith R.~J., Boyle B.~J., Shanks T., Loaring N.~S., Miller L., Lewis I.~J., 2001, MNRAS, 322, L29 
+\bibitem[\protect\citeauthoryear{D'Abrusco et al.}{2014}]{d'abrusco14} D'Abrusco R., Massaro F., Paggi A., Smith H.~A., Masetti N., Landoni M., Tosti G., 2014, ApJS, 215, 14 
 \bibitem[\protect\citeauthoryear{da Cunha et al.}{2017}]{dacunha17} da Cunha E., et al., 2017, PASA, 34, e047 
 \bibitem[Delchambre et al.(2018)]{delchambre18} Delchambre, L., Krone-Martins, A., Wertz, O., et al.\ 2018, arXiv:1807.02845
 \bibitem[\protect\citeauthoryear{de Vaucouleurs}{1948}]{devaucouleurs48} de Vaucouleurs G., 1948, AnAp, 11, 247
 \bibitem[\protect\citeauthoryear{Faber \& Jackson}{1976}]{faber76} Faber S.~M., Jackson R.~E., 1976, ApJ, 204, 668 
 \bibitem[\protect\citeauthoryear{Falco et al.}{1999}]{falco99} Falco E.~E., et al., 1999, ApJ, 523, 617
+\bibitem[\protect\citeauthoryear{Findlay et al.}{2018}]{findlay18} Findlay J.~R., et al., 2018, ApJS, 236, 44
 \bibitem[\protect\citeauthoryear{Flaugher et al.}{2015}]{flaugher15} Flaugher B., et al., 2015, AJ, 150, 150 
  \bibitem[\protect\citeauthoryear{Flewelling et al.}{2016}]{flewelling16} Flewelling H.~A., et al., 2016, arXiv, arXiv:1612.05243
 \bibitem[\protect\citeauthoryear{Foreman-Mackey et al.}{2013}]{foreman13} Foreman-Mackey D., Hogg D.~W., Lang D., Goodman J., 2013, PASP, 125, 306 
+\bibitem[\protect\citeauthoryear{Healey et al.}{2008}]{healey08} Healey S.~E., et al., 2008, ApJS, 175, 97 
+\bibitem[\protect\citeauthoryear{Hennawi et al.}{2006}]{hennawi06} Hennawi J.~F., et al., 2006, AJ, 131, 1 
+\bibitem[\protect\citeauthoryear{Henstock et al.}{1997}]{henstock97} Henstock D.~R., Browne I.~W.~A., Wilkinson P.~N., McMahon R.~G., 1997, MNRAS, 290, 380 
 \bibitem[\protect\citeauthoryear{Hunter}{2007}]{hunter07} Hunter, J.~D., et al. 2007, Computing in Science \& Engineering, 9, 3, 90-95
+\bibitem[\protect\citeauthoryear{Huo et al.}{2013}]{huo13} Huo Z.-Y., et al., 2013, AJ, 145, 159
+\bibitem[\protect\citeauthoryear{Inada et al.}{2014}]{inada14} Inada N., Oguri M., Rusu C.~E., Kayo I., Morokuma T., 2014, AJ, 147, 153
+\bibitem[\protect\citeauthoryear{Jackson et al.}{2012}]{jackson12} Jackson N., Rampadarath H., Ofek E.~O., Oguri M., Shin M.-S., 2012, MNRAS, 419, 2014 
 \bibitem[\protect\citeauthoryear{Jean \& Surdej}{1998}]{jean98} Jean C., Surdej J., 1998, A\&A, 339, 729
+\bibitem[\protect\citeauthoryear{Jones et al.}{2009}]{jones09} Jones D.~H., et al., 2009, MNRAS, 399, 683 
 \bibitem[\protect\citeauthoryear{Keeton, Kochanek, \& Falco}{1998}]{keeton98} Keeton C.~R., Kochanek C.~S., Falco E.~E., 1998, ApJ, 509, 561
+\bibitem[\protect\citeauthoryear{Kleinman et al.}{2013}]{kleinman13} Kleinman S.~J., et al., 2013, ApJS, 204, 5 
 \bibitem[\protect\citeauthoryear{Kneib, Cohen, \& Hjorth}{2000}]{kneib00} Kneib J.-P., Cohen J.~G., Hjorth J., 2000, ApJ, 544, L35 
 \bibitem[\protect\citeauthoryear{Kostrzewa-Rutkowska et al.}{2018}]{kostrzewa18} Kostrzewa-Rutkowska Z., et al., 2018, MNRAS
 \bibitem[\protect\citeauthoryear{Lee}{2017}]{lee17} Lee C.-H., 2017, A\&A, 605, L8 
@@ -499,12 +465,15 @@ The authors recognize and acknowledge the very significant cultural role and rev
 \bibitem[Lemon et al.(2018)]{lemon18} Lemon, C.~A., Auger, M.~W., McMahon, R.~G., \& Ostrovski, F.\ 2018, \mnras, 479, 5060 
 \bibitem[\protect\citeauthoryear{Lindegren et al.}{2016}]{lindegren16} Lindegren L., et al., 2016, A\&A, 595, A4 
 \bibitem[\protect\citeauthoryear{Lucey et al.}{2018}]{lucey18} Lucey J.~R., Schechter P.~L., Smith R.~J., Anguita T., 2018, MNRAS, 476, 927 
+\bibitem[\protect\citeauthoryear{Maddox et al.}{1990}]{maddox90} Maddox S.~J., Sutherland W.~J., Efstathiou G., Loveday J., 1990, MNRAS, 243, 692 
+\bibitem[\protect\citeauthoryear{Magain et al.}{2005}]{magain05} Magain P., Letawe G., Courbin F., Jablonka P., Jahnke K., Meylan G., Wisotzki L., 2005, Natur, 437, 381
 \bibitem[\protect\citeauthoryear{Magnier et al.}{2016a}]{magnier16a} Magnier E.~A., et al., 2016a, arXiv, arXiv:1612.05240 
 \bibitem[\protect\citeauthoryear{Magnier et al.}{2016b}]{magnier16b} Magnier E.~A., et al., 2016b, arXiv, arXiv:1612.05242 
 \bibitem[\protect\citeauthoryear{McMahon et al.}{2013}]{mcmahon13} McMahon R.~G., Banerji M., Gonzalez E., Koposov S.~E., Bejar V.~J., Lodieu N., Rebolo R., VHS Collaboration, 2013, Msngr, 154, 35
 \bibitem[\protect\citeauthoryear{Moffat}{1969}]{moffat69} Moffat A.~F.~J., 1969, A\&A, 3, 455
 \bibitem[\protect\citeauthoryear{More et al.}{2016}]{more16} More A., et al., 2016, MNRAS, 456, 1595
 \bibitem[\protect\citeauthoryear{Nelder \& Mead}{1965}]{nelder65} Nelder, J.~A., Mead. R., 1965, The Computer Journal 7, 308-13
+\bibitem[\protect\citeauthoryear{Ochner et al.}{2014}]{ochner14} Ochner P., et al., 2014, ATel, 6750
 \bibitem[Onaka \& al.(2008)]{ona08} Onaka P., Tonry J.~L., Isani S., Lee A., Uyeshiro R., Rae C., Robertson L., Ching G., Proc.\ 2008, \procspie, 7014, 12
 \bibitem[\protect\citeauthoryear{Oguri et al.}{2005}]{oguri05} Oguri M., et al., 2005, ApJ, 622, 106 
 \bibitem[\protect\citeauthoryear{Oguri et al.}{2006}]{oguri06} Oguri M., et al., 2006, AJ, 132, 999 
@@ -515,8 +484,10 @@ The authors recognize and acknowledge the very significant cultural role and rev
 \bibitem[\protect\citeauthoryear{Ostrovski et al.}{2017}]{ostrovski17} Ostrovski F., et al., 2017, MNRAS, 465, 4325
 \bibitem[\protect\citeauthoryear{Ostrovski et al.}{2018}]{ostrovski18} Ostrovski F., et al., 2018, MNRAS, 473, L116 
 \bibitem[\protect\citeauthoryear{Rubin et al.}{2018}]{rubin18} Rubin K.~H.~R., et al., 2018, ApJ, 859, 146
+\bibitem[\protect\citeauthoryear{Rusu et al.}{2013}]{rusu12} Rusu C.~E., Oguri M., Iye M., Inada N., Kayo I., Shin M.-S., Sluse D., Strauss M.~A., 2013, ApJ, 765, 139 
 \bibitem[\protect\citeauthoryear{Rusu et al.}{2016}]{rusu16} Rusu C.~E., et al., 2016, MNRAS, 458, 2
  \bibitem[\protect\citeauthoryear{Rusu et al.}{2017}]{rusu17} Rusu C.~E., et al., 2017, MNRAS, 467, 4220 
+ \bibitem[\protect\citeauthoryear{Sergeyev et al.}{2016}]{sergeyev16} Sergeyev A.~V., Zheleznyak A.~P., Shalyapin V.~N., Goicoechea L.~J., 2016, MNRAS, 456, 1948
  \bibitem[\protect\citeauthoryear{Schechter et al.}{2014}]{schechter14} Schechter P.~L., Pooley D., Blackburne J.~A., Wambsganss J., 2014, ApJ, 793, 96 
 \bibitem[\protect\citeauthoryear{Schlafly \& Finkbeiner}{2011}]{schlafly11} Schlafly E.~F., Finkbeiner D.~P., 2011, ApJ, 737, 103 
 \bibitem[Secrest et al.(2015)]{secrest15} Secrest, N.~J., Dudik, R.~P., Dorland, B.~N., et al.\ 2015, \apjs, 221, 12 
@@ -526,6 +497,7 @@ The authors recognize and acknowledge the very significant cultural role and rev
 \bibitem[\protect\citeauthoryear{Skrutskie et al.}{1997}]{skrutskie97} Skrutskie M.~F., et al., 1997, ASSL, 210, 25 
 \bibitem[\protect\citeauthoryear{Sluse et al.}{2012}]{sluse12} Sluse D., Chantry V., Magain P., Courbin F., Meylan G., 2012, A\&A, 538, A99 
 \bibitem[\protect\citeauthoryear{Sluse et al.}{2017}]{sluse17} Sluse D., et al., 2017, MNRAS, 470, 4838
+\bibitem[\protect\citeauthoryear{Szabo et al.}{2011}]{szabo11} Szabo T., Pierpaoli E., Dong F., Pipino A., Gunn J., 2011, ApJ, 736, 21 
 \bibitem[Tonry \& Onaka(2008)]{ton09} Tonry J., Onaka P.\ 2009, in Ryan S., ed., 
 Proceedings of the Advanced Maui Optical and Space Surveillance Technologies Conference.
 The Maui Economic Development Board, Kihei, HI, p. E40
@@ -533,6 +505,7 @@ The Maui Economic Development Board, Kihei, HI, p. E40
 \bibitem[\protect\citeauthoryear{Treu et al.}{2018}]{treu18} Treu T., et al., 2018, MNRAS, 481, 1041 
 \bibitem[\protect\citeauthoryear{Williams, Agnello, \& Treu}{2017}]{williams17} Williams P., Agnello A., Treu T., 2017, MNRAS, 466, 3088 
 \bibitem[\protect\citeauthoryear{Wilson et al.}{2016}]{wilson16} Wilson M.~L., Zabludoff A.~I., Ammons S.~M., Momcheva I.~G., Williams K.~A., Keeton C.~R., 2016, ApJ, 833, 194
+\bibitem[\protect\citeauthoryear{Wisotzki et al.}{1993}]{wisotzki93} Wisotzki L., Koehler T., Kayser R., Reimers D., 1993, A\&A, 278, L15 
 \bibitem[Wisotzki et al.(2002)]{wisotzki02} Wisotzki, L., Schechter, P.~L., Bradt, H.~V., Heinm{\"u}ller, J., \& Reimers, D.\ 2002, \aap, 395, 17 
 \bibitem[\protect\citeauthoryear{Wong et al.}{2017}]{wong17} Wong K.~C., et al., 2017, MNRAS, 465, 4895 
 \bibitem[\protect\citeauthoryear{Wright et al.}{2010}]{wright10} Wright E.~L., et al., 2010, AJ, 140, 1868-1881 
