@@ -1,0 +1,57 @@
+
+Response to the referee's comments
+
+The paper provides a new crossmatch between Pan-STARRS data and a WISE-based AGN catalogue to search for bright gravitationally lensed quasar candidates, and presents spectroscopic confirmation and detailed mass models for a recently-discovered quad candidate. The ideas behind the lens search (starting from a pure, large AGN catalogue) and the mass modelling results are in general very sound, and fit for a paper, however there are some major concerns with the candidate selection in Section 2. In particular a large number of the candidates don't seem to be in the original AGN catalogue and certainly don't have AGN-like WISE colors. This will require a bit of work and reselection so I suggest this paper needs moderate corrections. Please find further comments below.
+
+--- We wish to thank the referee for the thorough check of our sample of candidates. We realized that our selection did not correspond to the description in section 2, and in particular that it included hybrid criteria based on experiments with the Gaia source catalogue. We have thus rechecked our selection, resulting in a significantly different catalogue. 
+
+Section 1:
+-Ostrovski 2017 were the first to apply GMM to lensed quasars, it is worth citing them as well at mention of gaussian mixture models --- added the citation
+
+Section 2:
+-Mention which catalogue you are using from PS1, i.e. StackObjectThin or MeanObjectThin, also with a reference to the database paper: Flewelling 2016 --- we added a reference to the database paper. We also specified that we are using the custom catalogue version available through Vizier, which has been cleaned of spurious detections. That catalogue does not specify whether StackObjectThin or MeanObjectThin is used.
+
+-Include the number after applying the |b|>15 limit. Does the 5 counterparts include the two required within 2”? --- We have included the number, and changed to 6 counterparts within 10 arcsec (including the required 2 within 2")
+
+-I understand that you want to keep the number of objects to eyeball down but the requirement of no more than five counterparts within 20 arcseconds could be too restrictive. How much does this actually reduce the number of systems that are not globular clusters/crowded regions? How well would this work on known lensed quasars? How many objects does this throw out? Again include the number of candidates after applying this constraint. You mention later that the purity of the Secrest 2015 catalogue is very high (misclassification < 0.04%) so please include some more context on what is happening in this part of the selection. --- We changed this requirement to a maximum of 6 counterparts within 10", and reported the relevant numbers for the sample of candidates as well as that of known lenses. The impact of the new requirement is very small.
+
+-GJT should be GJN? --- corrected the typo
+
+-Please mark which 10 candidates had central red emission. Are these the B grade systems in table 1, if so state this explicitly? --- as our new sample is significantly larger, we have no longer used Hostlens to look for extended emission. We removed the relevant text.
+
+-Some systems were followed up with Keck. Mention this in the text and also what the outcomes of the systems were in the table, i.e. quasar+star? What were the two components of J0214+4618? --- The systems which were followed-up by Keck are no longer present in our sample. We performed a thorough search through the literature and reported the results in Table 1. J0214+4618 is no longer part of the sample.
+
+-Two systems were modelled with glafic, please briefly mention the lens model and if modelled in the same way as 2M1134 you can reference that later section here for details. --- Only one of the systems is present in the new sample. We mentioned the lens model as footnote to Table 1.
+
+-The following are concerns about individual objects in the candidate list of Table1:
+-they do not all cover your galactic latitute cut: J0214+4618 (b=-14), J0353+5213 (b=-1), J1926+2245 (b=3) --- These systems have been removed in the new sample
+
+-more than half are not in the original Secrest et al. 2015 table: the original Mateos et al. 2012 WISE selection requires W1-W2>~0.5 in Vega, whereas 29 of the 53 candidates do not even satisfy this criterion. --- We addressed this in the new sample
+
+- This 2” search radius, for bright cusp-like quads like PSJ0147, will be around the WISE centroid which is centred on the bright 3 images. I've checked this for the case of PSJ0147 and the Pan-STARRS meanobjectstack have detections a distance of 0.3 and 2.94 arcseconds from the Secrest position. Similar results for stackobjectthin table using the Secrest position and the one listed in Table 1. How could this system have been selected? --- We changed the requirement to 3" instead of 2", thus insuring that the system is selected. 
+
+-I have also performed NED searches for all of the systems which reveals some known things that the authors have missed. With whatever reselection is applied/new candidate list, please at least check NED to see if any are known systems.
+-PS1 J092718+211357 was already discovered by Inada et al. 2012 (SQLS V) as SDSS J092718.37+211357.4 - cite this paper if this object remains in the final sample
+-PS1 J171101+292950 same as above but Inada 2008 (SQLS II) ...SDSS J171101.70+292950.9 - cite this paper if this object remains in the final sample
+-PS1 J123558-023503 has already been followed up by Inada 2008 (SQLS II) as SDSS J123558.55-023503.3 as a star+quasar- cite this paper if this object remains in the final sample
+-PS1 J151752+135619 has an SDSS spectrum, classifying it as a star.
+-The second quad candidate PS1 J205143-111444 seems to have one very red component, I'm not sure I would call this 4 blue objects and also 1 is very faint. What could make one image so much redder?
+--- We performed a NED search and listed the results in Table 1 for all systems, with references. We removed the mention of four blue objects for PS1 J205143-111444. We limited our analysis of this system (which has since also been reported by Delchambre et al.) to the Glafic modeling, so we have not studied the reddening in detail. But the PS1 images of J1134, which is the subject of our paper, similarly show that a single image is much fainter. 
+
+-Once the selection criteria have been sorted out, it would be nice to see some comments on why more known quads were selected than known doubles. If this is because of a bias towards quads being more likely to have at least two counterparts then perhaps this tells you about the purity of your candidates (you might expect similar ratios of quads to doubles for a pure lens sample). Unless you believe that there is a strong bias against confirmed doubles in known lenses, which is unlikely when comparing to simulations. --- Our final sample actually contains more known doubles than known quads, but we are also missing significantly more known doubles, as pointed out in the text. We attribute this to the visual classification, as it is more difficult for the graders to agree on doubles which do not show a clear lensing galaxy, and also for doubles to pass the first stage of the visual inspection. 
+
+Section 3:
+-The VLT Survey Telescope ATLAS survey is normally referred to as VST-ATLAS instead of VLT ATLAS --- we made the change
+
+Section 5:
+-What would the SIS velocity dispersion of nearby galaxy (30") in the north-east be in order to account for the external shear of 0.19 with the mass model including GX? Is it now more reasonable or is a further source required? --- We added more text to address this. While GX is not enough to explain the shear, we argued that the PS1 images are likely too shallow to reveal anything more than the brightest components of the nearby group/cluster.
+
+Section 5.1:
+-"All predicted ratios are above the measured ones, again consistent with extinction."-What does this mean? This would simply be the other way round if you did ratios like A/B instead of B/A. Or are you saying most flux ratios are relative to A and C, so these images have higher extinction? --- We removed the sentence to avoid confusion, and slightly clarified the remaining text. The plot shows all possible combinations of flux ratios, and the text clarifies that, focusing on the strongly wavelength-varying ratios and in the context of interpreting the variation as due to extinction, extinction(B) > extinction(C) > extinction(A).
+
+-Could you explain how you get 37 degrees of freedom to help clarify the exact parameters of the model (e.g. costraints from N1 flux ratios from X bands, 1 from lens redshift, N2 extinctions, etc.). How can you be getting more than 37 constraints from 4 images and at most 8 wavelengths. This is three independent flux ratios so 24 independent constraints. --- Indeed, this was a mistake. For example, from 4 images and 8 wavelengths we get 24 independent constraints and we have 1 (redshift) + 1 (extinction curve parameter) + 3 (independent extinctions) + 3 (independent magnifications) = 8 parameters.
+
+Additional changes:
+- We changed the title to add "quasar pairs", in order to raise the attention of the AGN community and to account for the fact that many of our non-lens candidates are expected to be quasar pairs
+- We added an additional author, Chih-Fan Chen
+- We added references to new papers (Delchambre et al., Lemon et al. in prep.)
