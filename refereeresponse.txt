@@ -9,7 +9,7 @@ Section 1:
 -Ostrovski 2017 were the first to apply GMM to lensed quasars, it is worth citing them as well at mention of gaussian mixture models --- added the citation
 
 Section 2:
--Mention which catalogue you are using from PS1, i.e. StackObjectThin or MeanObjectThin, also with a reference to the database paper: Flewelling 2016 --- we added a reference to the database paper. We also specified that we are using the custom catalogue version available through Vizier, which has been cleaned of spurious detections. That catalogue does not specify whether StackObjectThin or MeanObjectThin is used.
+-Mention which catalogue you are using from PS1, i.e. StackObjectThin or MeanObjectThin, also with a reference to the database paper: Flewelling 2016 --- we added a reference to the database paper. We also specified that we are using the custom catalogue version available through Vizier, which has been cleaned of spurious detections. That catalogue contains a combination of measured quantities from StackObjectThin and MeanObjectThin.
 
 -Include the number after applying the |b|>15 limit. Does the 5 counterparts include the two required within 2”? --- We have included the number, and changed to 6 counterparts within 10 arcsec (including the required 2 within 2")
 
