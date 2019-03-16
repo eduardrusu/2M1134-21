@@ -1,0 +1,61 @@
+Reviewer's Comments:
+Reviewer: 1
+Comments to the Author
+It is rewarding to see the authors have refined their selection technique based on my previous comments and the target list is now consistent with the search method. I have several comments about the new candidate list and how useful it would be to the community. I believe that about 90-95 percent of the list is contaminant systems, mostly quasar+star projections, so in its current format it would be detrimental to share with the community without warning of this high contaminant rate. The analysis of 2M1134 is all fine with only a couple of comments left to address. Once the candidate section is addressed, I think this paper will be in an acceptable format. Currently it requires these moderate corrections.
+
+\section{Introduction}
+The flux/position offset paper references are incorrect. If it is the survey offsets to Gaia you are referencing then the papers are Lemon et al. 2017 (2017MNRAS.472.5023L) and Agnello \& Spiniello 2018 (2018arXiv180511103A). The references you have provided are for Gaia multiplet searches.
+
+RESPONSE: We have corrected these and expended the list of references.
+
+\section{Search}
+
+Step 4 of the selection process is to remove crowded regions and globular clusters, by ensuring N$\leq$6 PS1 counterparts within 10" of each candidate. This brings the number down from 25493 to 25311, i.e. a removal of 182 systems or $<$1 percent. When this is applied to the known lenses within Pan-STARRS which must be in this 25493, you say this is 38 such systems, and this same step takes the number from 36 to 28, i.e. $>$20 percent loss of lenses. This seems like a step that could be removed, and not in keeping with the statement "These conditions were chosen in order to recover most of the known lenses at the intersection of PS1 and the Secrest catalogue". Perhaps the numbers are wrong, but if not, a comment must be included as to why this step was included. It makes sense that some lenses are in crowded fields, i.e. the lens galaxies are embedded in overdensities of galaxies and also the systems themselves can contribute 5 components alone (4 images + a lens galaxy). I imagine a Gaia based density would be better to remove the aforementioned contaminants, while still keeping the known lenses.
+
+RESPONSE: We have checked that the reported number of lenses removed at this stage was incorrect. No lens was in fact included in the 182 systems. We have since inspected all of these systems, and have therefore decided to remove this automatic selection step.  
+
+How big were the cutouts that you visually inspected? Perhaps too small to find cluster lenses like SDSSJ1004+4112? Does the faint magnitude cut at i=19.5 apply to both components or just the faintest?
+
+RESPONSE: The cutouts were 30x30 arcsec. We checked that SDSSJ1004+4112 was included entirely inside the cutouts, but was given a marginally low grade (0, 1, 1) at the second visual inspection stage, and therefore did not make it into the final sample. In any case, our search is biased against large separation systems, because of the requirement of having 2 PS1 sources inside 3". We added text describing the lessons learned from the known lenses we missed at the visual inspection stage. The magnitude cut was applied to the component spatially closest to the WISE source coordinates. We have clarified this in the text. 
+
+The numbers do not quite add up: 26 known lenses have their cutouts downloaded/4 are missed at the second inspection stage and 10 at the first inspection stage = 14. So you should have 12 lenses recovered in your sample, however you state 13. Please address this. 
+
+RESPONSE: We have since cross-checked with a newer catalogue of lenses. Out of 32 known lenses included in our cutouts, we recover 15. We have updated the text with the new numbers. 
+
+I do not understand this phrase: "Indeed, 80 of our candidates, the majority of those with matches in the literature (excluding known lenses) consist of at least one quasar". Do you mean 80 of your 312 candidates have matches in the literature with at least one quasar? How many do not? 
+
+RESPONSE: Yes, this is what we meant. Among the 312 systems, there are only 7 matches in the literature with spectroscopic data but without confirmed AGN. Note that the spectroscopy seems to be available for a single component of the pair in each system, so the other component may still be a quasar. 
+
+Following the last point, you should not include already followed up candidates in your final table. This is meant to be a candidate list. Remove the known lenses (you have already listed them entirely in the text), and remove the confirmed quasar pairs/quasar+star systems/low redshift galaxies, while mentioning in the text exactly how many of each of these there were in the 312 candidates. Listing them in their entirety does not help. The A and B grade candidates can remain in the main text, but the full list with C grade candidates should be in an Appendix. This format would be of the most use to the community, rather than having to go through the whole list to select good candidates.
+
+RESPONSE: As suggested, we divided our list of candidates into two tables. The table in the main text includes only the candidates which have survived our classification criteria, but are not yet confirmed. The list in the appendix contains the already confirmed candidates, as well as the sample of rejected candidates. However, we have decided to keep the grade C surviving candidates inside the main table. The reason for this is that our grading system will mostly assign "C" to candidates which do not show evidence of a lensing galaxy and are therefore likely to be quasar pairs. As close quasar pairs are of interest to the community, we decided not to discriminate against them, and to include them as a byproduct of our search. This is justified in the text and also in the paper title change we made in our first revision. 
+
+I have inspected each candidate system and have used a WISE+Gaia classifier for each system. This suggest around 280 systems are very likely quasar+star systems. This demonstrates how difficult it is to discover lensed quasars based only on a visual search. You should include a discussion on your expected false positive rate, through a simple consideration of the quasar sky density from Secrest 2015 and the blue star density in the $|b|>$15 sky, the latter can come from a quick search in Gaia based on the BP-RP colour. This should help recover the 90 percent contaminant rate at the modest separations you are considering (2 to 4 arcseconds). 
+
+RESPONSE: Indeed, we followed the referee's excellent suggestion to use Gaia measurements (proper motions, parallax and astrometric excess noise) as a classifier. This has removed 63% of our sample as mostly quasar+star pairs. The reason we have not done so originally is that Gaia DR2 was released after our initial submission. As for the WISE classifier, we believe the referee is referring to the direct modeling of unWISE pixel data, as was done by Lemon et al. 2019, in order to extract the colors of the unresolved secondary components in each pair. We refrain from this based on two reasons: 1. We think this is beyond the scope of our catalogue-based search and do not have the machinery in place to do this. 2. We followed the referee's suggestion of estimating the true rate of quasar pairs + lenses for our candidates which pass the Gaia criteria. Based on an AGN/Gaia source density comparison, we found a fraction of ~4%, consistent with the referee's estimate. However, If we focus on the 27 objects (ignoring quads) from our sample which were either confirmed or ruled out spectroscopically, the rate is ~70%. While it is true that the spectroscopic selection from various literature sources is a hybrid and therefore subject to bias, such a large fraction is more consistent with the expectation based on quasar-quasar clustering, given the typical separations. Even if we simply divide the number of spectroscopically confirmed candidates to the total number of surviving candidates (after Gaia) we get ~22%, again higher. We therefore expect that the proposed WISE selection will miss true lenses and quasar pairs, and prefer not to implement it. We have now made significant additions to Section 2 to reflect these changes.
+
+Notes on Table 1 and particular candidates:
+-some of the notes do not match up to the objects: e.g. 091746-160623 and 205143-111444 you note is a Delchambre et al. 2018 candidate but this, and other candidates, are not mentioned in their paper. Please clarify this, since they are not returned in the crossmatches with Simbad or NED.
+RESPONSE: The latter object is mentioned in Section 3.3 of Delchambre et al. 2019 (this is the former Delchambre et al. 2018 paper). The first objects and several others are included in the catalogue of Gaia clusters described in Delchambre et al. 2019. For these systems, we added the note "included in the Delchambre et al. (2019) Gaia clusters catalogue".
+-some candidates do not have the correct paper labelled (e.g. 082218+665957 is from Lemon et al. 2018 not the Lemon et al. in prep paper you cite elsewhere)
+RESPONSE: We corrected this and other similar mistaken references.
+-013459+243049 has two SDSS quasar spectra, not one; it can be listed as a confirmed (by you) nearly identical quasar pair
+RESPONSE: This has been corrected as suggested.
+-132853+261501 has two SDSS spectra; one is a star so list it as ruled out by you
+RESPONSE: This has been corrected as suggested.
+
+\section{Lens modelling}
+Large values of shear perpendicular to the mass axis are often a limitation of the model, e.g. GraL J181730853+272940139 from Rusu \& Lemon 2018. Can the apparently large shear disappear in a similar way as it did for GraL J181730853+272940139, e.g. using a SIS+shear+a more disky model? Even if you do not have the degrees of freedom to set this (since you do not have an orientation for the disk), you should briefly discuss whether SIE+shear models that predict large shears are in general due to a large shear or due to a problem with the mass models. This could be done with a simple reference to Holder and Schechter 2003, but a slightly more detailed discussion would be preferred since the rest of the section is dependent on the requirement of a large external shear.
+
+We have originally attempted to fit a Sersic+SIS+shear model, but chose to discard it because it behaves equivalently to our SIE+shear model, requiring similarly large ellipticity and perpendicularly oriented shear. Nonetheless, we agree with the referee that this model should be discussed, and we have now mentioned it in the text. We also made a mention of the Bettoni 2019 paper, which features another lens with a remarkably similar diamond-like configuration. Finally, we referred to the Holder and Schechter 2003 paper and concluded that the large shear does not appear to be a limitation of our mass model. 
+
+\section{Flux Ratios}
+Include in the text the relevant discussion that you have provided in your first response on what constraints and free parameters you are constraining in the extinction-based fit, i.e. what are the 8 parameters you are constraining and what are the (independent) constraints.
+
+RESPONSE: We have added this to the text as a footnote on page 11.
+
+\section{Other}
+-repeated word in section 3: 'We therefore model the data using using ..."
+RESPONSE: Corrected.
+-section 6 you say "we present our sample of 54 promising candidates", please correct this to whatever the length of the new list actually becomes. Also in this section, please correct the number from 5 quads to 6.
+RESPONSE: Corrected.
